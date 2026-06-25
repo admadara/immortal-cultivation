@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: immortal-cultivation
+    runtime: node
+    buildCommand: cd client && npm install && npx vite build && cd ../server && npm install
+    startCommand: cd server && node src/index.js
