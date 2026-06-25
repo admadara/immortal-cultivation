@@ -1,0 +1,76 @@
+{
+  "maxPetsPerUser": 8,
+  "activePetSlots": 1,
+  "progression": {
+    "pointsPerLevel": 5,
+    "note": "己方妖兽：底属性同角色，每升1级+5可分配点，升级不重置。战斗敌对妖兽仍由服务端随机分配属性。"
+  },
+  "eggTemplates": [
+    { "templateId": "egg_001", "name": "灵狐蛋", "speciesId": "pet_fox", "rarity": "平凡" },
+    { "templateId": "egg_002", "name": "玄龟蛋", "speciesId": "pet_turtle", "rarity": "珍品" },
+    { "templateId": "egg_003", "name": "赤焰兽蛋", "speciesId": "pet_flame_beast", "rarity": "稀有" },
+    { "templateId": "egg_004", "name": "苍狼蛋", "speciesId": "pet_wolf", "rarity": "平凡" },
+    { "templateId": "egg_005", "name": "金鳞蛇蛋", "speciesId": "pet_serpent", "rarity": "稀有" },
+    { "templateId": "egg_006", "name": "幼龙蛋", "speciesId": "pet_drake", "rarity": "传说" }
+  ],
+  "species": {
+    "pet_fox": {
+      "name": "灵狐",
+      "portrait": "狐",
+      "trait": "迷踪步：闪避后下次咒法必中",
+      "baseStats": { "力量": 8, "耐力": 7, "敏捷": 14, "灵力": 10, "精神": 9 },
+      "growthPerLevel": { "力量": 1, "耐力": 1, "敏捷": 2, "灵力": 1.2, "精神": 1 },
+      "skills": ["pet_fox_mist_bolt", "pet_fox_agile_passive"]
+    },
+    "pet_turtle": {
+      "name": "玄龟",
+      "portrait": "龟",
+      "trait": "玄甲：防御时恢复少量生命",
+      "baseStats": { "力量": 10, "耐力": 16, "敏捷": 4, "灵力": 6, "精神": 12 },
+      "growthPerLevel": { "力量": 1.2, "耐力": 2.5, "敏捷": 0.5, "灵力": 0.8, "精神": 1.5 },
+      "skills": ["pet_turtle_shell", "pet_turtle_endure"]
+    },
+    "pet_flame_beast": {
+      "name": "赤焰兽",
+      "portrait": "兽",
+      "trait": "焚脉：咒法伤害附带灼烧感",
+      "baseStats": { "力量": 14, "耐力": 10, "敏捷": 9, "灵力": 14, "精神": 8 },
+      "growthPerLevel": { "力量": 2, "耐力": 1.2, "敏捷": 1, "灵力": 2, "精神": 0.8 },
+      "skills": ["pet_flame_breath", "pet_flame_fury"]
+    },
+    "pet_wolf": {
+      "name": "苍狼",
+      "portrait": "狼",
+      "trait": "嗜血：对低血目标炼体伤害提升",
+      "baseStats": { "力量": 14, "耐力": 11, "敏捷": 13, "灵力": 6, "精神": 6 },
+      "growthPerLevel": { "力量": 2.2, "耐力": 1.5, "敏捷": 1.8, "灵力": 0.6, "精神": 0.6 },
+      "skills": ["pet_wolf_rend", "pet_wolf_bloodlust"]
+    },
+    "pet_serpent": {
+      "name": "金鳞蛇",
+      "portrait": "蛇",
+      "trait": "毒牙：命中降低目标精神抗性",
+      "baseStats": { "力量": 12, "耐力": 10, "敏捷": 16, "灵力": 15, "精神": 10 },
+      "growthPerLevel": { "力量": 1.5, "耐力": 1.2, "敏捷": 2, "灵力": 1.8, "精神": 1.2 },
+      "skills": ["pet_serpent_venom", "pet_serpent_fang_passive"]
+    },
+    "pet_drake": {
+      "name": "幼古龙裔",
+      "portrait": "龙",
+      "trait": "龙息：偶发全体咒法溅射",
+      "baseStats": { "力量": 18, "耐力": 16, "敏捷": 10, "灵力": 18, "精神": 14 },
+      "growthPerLevel": { "力量": 2.5, "耐力": 2, "敏捷": 1, "灵力": 2.5, "精神": 1.5 },
+      "skills": ["pet_drake_breath", "pet_drake_scale"]
+    }
+  },
+  "capture": {
+    "baseChance": 0.35,
+    "hpBelowPercentBonus": 0.25,
+    "note": "战斗胜利后可尝试捕捉，敌方血量越低成功率越高"
+  },
+  "train": {
+    "expPerFeed": 25,
+    "feedCostSpiritStone": 20
+  },
+  "hatch": { "spiritStone": 50 }
+}

@@ -1,0 +1,12 @@
+{
+  "max": 160,
+  "recover": {
+    "amount": 1,
+    "intervalSec": 300,
+    "note": "每 5 分钟恢复 1 点体力"
+  },
+  "cost": {
+    "alchemyPerTick": 1,
+    "secretRealm": "见 config/secret-realm.json 各秘境 staminaCost"
+  }
+}

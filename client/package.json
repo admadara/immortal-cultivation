@@ -1,0 +1,79 @@
+{
+  "name": "xiuxianliandan-client",
+  "private": true,
+  "version": "1.0.0",
+  "description": "修仙炼丹 · 客户端（Windows / Android）",
+  "author": "xiuxianliandan",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:remote": "cross-env VITE_API_BASE=http://43.153.227.131:3000 vite",
+    "dev:electron": "concurrently -k \"vite\" \"wait-on http://127.0.0.1:5173 && cross-env ELECTRON_DEV=1 electron .\"",
+    "build": "cross-env ELECTRON_BUILD=1 vite build",
+    "build:android": "cross-env CAPACITOR_BUILD=1 vite build --mode android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android",
+    "build:apk:debug": "npm run build:android && npm run cap:sync && node scripts/patch-android-network.mjs && node scripts/assemble-android.mjs debug",
+    "build:apk:release": "npm run build:android && npm run cap:sync && node scripts/patch-android-network.mjs && node scripts/assemble-android.mjs release",
+    "build:apk": "npm run build:apk:debug",
+    "build:win": "npm run build && electron-builder --win --x64",
+    "build:win:portable": "npm run build && electron-builder --win portable --x64",
+    "preview": "vite preview",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.2.0",
+    "@capacitor/core": "^7.2.0",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.34",
+    "vue-router": "^5.0.7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.2.0",
+    "@vitejs/plugin-vue": "^6.0.6",
+    "concurrently": "^9.2.1",
+    "cross-env": "^7.0.3",
+    "electron": "^35.1.2",
+    "electron-builder": "^25.1.8",
+    "vite": "^8.0.12",
+    "wait-on": "^8.0.3"
+  },
+  "build": {
+    "appId": "com.xiuxianliandan.client",
+    "productName": "修仙炼丹",
+    "copyright": "Copyright © 2026",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "electronDist": "node_modules/electron/dist",
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        },
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    },
+    "portable": {
+      "artifactName": "${productName}-${version}-便携.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "${productName}-${version}-安装包.exe"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "currency": "灵石",
+  "exchange": {
+    "feeRate": 0.1,
+    "note": "交易所成交收取 10% 手续费（卖方到账 90%）"
+  },
+  "marketStall": {
+    "pricePerSlot": 100,
+    "serverAuthoritativeRefresh": true,
+    "timezone": "Asia/Shanghai",
+    "refreshCron": ["08:00", "16:00", "24:00"]
+  },
+  "items": {
+    "trackCreatedAt": true,
+    "mutationRoll": "onWarehouseEntry",
+    "note": "道具入库后 roll 变异（±15% 与 3% 变异）；地摊购买揭晓后入库时结算"
+  },
+  "treasurePavilion": {
+    "configFile": "treasure-pavilion.json",
+    "sellRarities": ["平凡", "珍品"]
+  }
+}

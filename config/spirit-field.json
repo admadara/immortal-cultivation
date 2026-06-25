@@ -1,0 +1,17 @@
+{
+  "plotCount": 6,
+  "highHerbRarities": ["稀有", "传说", "仙珍"],
+  "lootReplaceChance": {
+    "稀有": 0.72,
+    "传说": 0.82,
+    "仙珍": 0.92
+  },
+  "seeds": [
+    { "id": "seed_020", "herbTemplateId": "herb_020", "name": "千年灵芝种", "rarity": "稀有", "growMinutes": 45 },
+    { "id": "seed_021", "herbTemplateId": "herb_021", "name": "龙血果种", "rarity": "传说", "growMinutes": 90 },
+    { "id": "seed_022", "herbTemplateId": "herb_022", "name": "冰魄莲种", "rarity": "稀有", "growMinutes": 40 },
+    { "id": "seed_023", "herbTemplateId": "herb_023", "name": "流沙棘种", "rarity": "稀有", "growMinutes": 35 },
+    { "id": "seed_024", "herbTemplateId": "herb_024", "name": "九叶还魂草种", "rarity": "传说", "growMinutes": 120 },
+    { "id": "seed_030", "herbTemplateId": "herb_030", "name": "混沌莲子种", "rarity": "仙珍", "growMinutes": 180 }
+  ]
+}

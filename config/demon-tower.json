@@ -1,0 +1,270 @@
+{
+  "id": "demon_lock_tower",
+  "name": "锁妖塔",
+  "version": 3,
+  "entry": {
+    "minPlayerRealm": "练气",
+    "staminaCost": 10,
+    "image": "demon-tower-entry.svg",
+    "background": "demon-tower-hall.svg",
+    "desc": "封印妖塔五层探路，每层可再战三次；用尽后退至上一层起点。",
+    "rulesText": [
+      "消耗体力入塔，每层战斗失败可本层重来 3 次",
+      "本层重来用尽后，将退至上一层起点（首层失败则传出塔外）",
+      "逃跑成功可脱离当前妖战，失败则跳过本回合",
+      "与残魂、石碑交谈可获得提示或补给"
+    ]
+  },
+  "rules": {
+    "fogRevealRadius": 1,
+    "persistVitalsBetweenCells": true,
+    "defeatPolicy": "retry_floor",
+    "floorRetriesMax": 3,
+    "combatMaxEnemyLayerOverPlayer": 2
+  },
+  "clearReward": {
+    "spiritStone": 280,
+    "exp": 600
+  },
+  "npcs": [
+    {
+      "id": "guardian_1",
+      "name": "镇塔老人",
+      "title": "一层守塔残魂",
+      "portrait": "tower-npc-guardian.svg",
+      "lines": [
+        "小友，此塔乃上古封妖之所，勿贪宝物误了心性。",
+        "一层妖气尚弱，可先熟悉迷雾中的脚步。"
+      ],
+      "idleLines": ["老人微微颔首，不再多言。"],
+      "rewardOnTalk": { "healPct": 0.15 },
+      "choices": [
+        {
+          "id": "ask_path",
+          "text": "请教前路",
+          "hint": "妖兽多在碑林两侧，宝箱在东南角。",
+          "reward": { "spiritStone": 8 }
+        }
+      ]
+    },
+    {
+      "id": "merchant_2",
+      "name": "瓶灵",
+      "title": "二层炼狱廊游商",
+      "portrait": "tower-npc-merchant.svg",
+      "lines": [
+        "嘿嘿，困在此廊百年，倒也有几样零碎灵石换与你。",
+        "镇柱机关在入口甬道，踩上去石门自开。"
+      ],
+      "idleLines": ["瓶灵拨弄着玉瓶，似在等下一位过客。"],
+      "choices": [
+        {
+          "id": "trade",
+          "text": "交换情报",
+          "hint": "西侧宝箱后有蝙蝠群，备好灵力。",
+          "reward": { "spiritStone": 20, "healPct": 0.1 }
+        }
+      ]
+    },
+    {
+      "id": "ice_spirit_3",
+      "name": "玄冰魅",
+      "title": "三层狱灵",
+      "portrait": "tower-npc-merchant.svg",
+      "lines": [
+        "玄冰门需先解「滑块锁」……数字顺了，门自开。",
+        "奴家只能提醒至此，莫要怨我。"
+      ],
+      "idleLines": ["魅影在冰雾中闪烁，难以捉摸。"],
+      "rewardOnTalk": { "mpPct": 0.2 }
+    },
+    {
+      "id": "golem_4",
+      "name": "石傀残念",
+      "title": "四层镇魔台",
+      "portrait": "tower-npc-guardian.svg",
+      "lines": [
+        "推箱入阵眼，镇魔门方启。",
+        "台上有鼠王盘踞，勿轻敌。"
+      ],
+      "idleLines": ["石傀双目微光，沉默如旧。"]
+    },
+    {
+      "id": "tower_lord",
+      "name": "塔主幻影",
+      "title": "锁妖核心",
+      "portrait": "tower-npc-guardian.svg",
+      "lines": [
+        "能至此层，算你有几分本事。",
+        "击败我，塔印自散。若败，本层重来便是。"
+      ],
+      "idleLines": ["幻影凝视着你，战意未消。"]
+    }
+  ],
+  "steles": [
+    {
+      "id": "stele_f1",
+      "title": "镇妖碑",
+      "lines": [
+        "「一层镇妖碑：屠妖勿恋战，开门先寻机关。」",
+        "碑下灵气可略微恢复气血。"
+      ],
+      "rewardOnRead": { "healPct": 0.1 },
+      "hint": "楼梯在北侧尽头。"
+    },
+    {
+      "id": "stele_f3",
+      "title": "玄冰刻文",
+      "lines": [
+        "「冰狱之门，序从「一」始，零为虚位。」",
+        "滑块锁在狱灵栖处附近。"
+      ],
+      "hint": "滑块锁位于层中南侧。"
+    }
+  ],
+  "floors": [
+    {
+      "floor": 1,
+      "name": "一层·镇妖碑",
+      "theme": "stone",
+      "background": "tower-floor-1.svg",
+      "lore": "碑林环绕，妖气初现，适合熟悉迷雾与战斗。",
+      "objective": "清理妖兽，抵达北侧楼梯。",
+      "grid": { "width": 9, "height": 9 },
+      "cells": [
+        { "x": 4, "y": 4, "type": "start" },
+        { "x": 4, "y": 3, "type": "empty" },
+        { "x": 4, "y": 5, "type": "empty" },
+        { "x": 3, "y": 4, "type": "empty" },
+        { "x": 5, "y": 4, "type": "empty" },
+        { "x": 2, "y": 4, "type": "npc", "npcId": "guardian_1", "label": "老人" },
+        { "x": 6, "y": 4, "type": "stele", "steleId": "stele_f1", "label": "碑" },
+        { "x": 3, "y": 3, "type": "combat", "encounterId": "wild_wolf", "enemyCount": 1 },
+        { "x": 5, "y": 3, "type": "combat", "encounterId": "moss_toad", "enemyCount": 1 },
+        { "x": 3, "y": 5, "type": "chest", "rewards": { "spiritStone": [18, 40] } },
+        { "x": 5, "y": 5, "type": "heal", "label": "灵泉" },
+        { "x": 4, "y": 2, "type": "empty" },
+        { "x": 4, "y": 1, "type": "empty" },
+        { "x": 4, "y": 0, "type": "stairs", "targetFloor": 2 }
+      ]
+    },
+    {
+      "floor": 2,
+      "name": "二层·炼狱廊",
+      "theme": "inferno",
+      "background": "tower-floor-2.svg",
+      "lore": "炼狱廊火焰余温未散，需触发镇柱机关开启石门。",
+      "objective": "踩「关」开石门，前往三层入口。",
+      "grid": { "width": 11, "height": 11 },
+      "cells": [
+        { "x": 1, "y": 9, "type": "start" },
+        { "x": 1, "y": 8, "type": "empty" },
+        { "x": 1, "y": 7, "type": "empty" },
+        { "x": 1, "y": 6, "type": "switch", "label": "镇柱机关", "opensDoorIds": ["f2_gate"] },
+        { "x": 1, "y": 5, "type": "empty" },
+        { "x": 2, "y": 5, "type": "empty" },
+        { "x": 3, "y": 5, "type": "npc", "npcId": "merchant_2", "label": "瓶灵" },
+        { "x": 4, "y": 5, "type": "empty" },
+        { "x": 5, "y": 5, "type": "empty" },
+        { "x": 6, "y": 5, "type": "combat", "encounterId": "forest_spirit", "enemyCount": 1 },
+        { "x": 7, "y": 5, "type": "combat", "encounterId": "wild_wolf", "enemyCount": 2 },
+        { "x": 8, "y": 5, "type": "chest", "rewards": { "spiritStone": [35, 60] } },
+        { "x": 9, "y": 5, "type": "heal", "label": "余烬泉" },
+        { "x": 5, "y": 4, "type": "empty" },
+        { "x": 5, "y": 3, "type": "empty" },
+        { "x": 5, "y": 2, "type": "empty" },
+        { "x": 5, "y": 1, "type": "empty" },
+        { "x": 5, "y": 0, "type": "door", "doorId": "f2_gate", "label": "石门" },
+        { "x": 6, "y": 0, "type": "empty" },
+        { "x": 7, "y": 0, "type": "empty" },
+        { "x": 8, "y": 0, "type": "empty" },
+        { "x": 9, "y": 0, "type": "stairs", "targetFloor": 3 }
+      ]
+    },
+    {
+      "floor": 3,
+      "name": "三层·玄冰狱",
+      "theme": "frost",
+      "background": "tower-floor-3.svg",
+      "lore": "玄冰锁链封门，滑块锁与狱灵相伴。",
+      "objective": "解开滑块锁，通过玄冰门。",
+      "grid": { "width": 10, "height": 10 },
+      "cells": [
+        { "x": 1, "y": 8, "type": "start" },
+        { "x": 1, "y": 7, "type": "empty" },
+        { "x": 1, "y": 6, "type": "empty" },
+        { "x": 2, "y": 6, "type": "empty" },
+        { "x": 3, "y": 6, "type": "combat", "encounterId": "thunder_bat", "enemyCount": 1 },
+        { "x": 4, "y": 6, "type": "empty" },
+        { "x": 5, "y": 6, "type": "empty" },
+        { "x": 5, "y": 5, "type": "puzzle", "puzzleId": "f3_slide", "puzzleKind": "slide", "label": "滑块锁", "opensDoorIds": ["f3_gate"], "slide": { "size": 3, "initial": [1, 2, 3, 4, 0, 5, 6, 7, 8], "goal": [1, 2, 3, 4, 5, 6, 7, 8, 0] } },
+        { "x": 6, "y": 6, "type": "npc", "npcId": "ice_spirit_3", "label": "狱灵" },
+        { "x": 7, "y": 6, "type": "combat", "encounterId": "bandit_cultivator", "enemyCount": 1 },
+        { "x": 5, "y": 7, "type": "stele", "steleId": "stele_f3", "label": "刻文" },
+        { "x": 5, "y": 4, "type": "empty" },
+        { "x": 5, "y": 3, "type": "empty" },
+        { "x": 5, "y": 2, "type": "empty" },
+        { "x": 5, "y": 1, "type": "empty" },
+        { "x": 5, "y": 0, "type": "door", "doorId": "f3_gate", "label": "玄冰门" },
+        { "x": 6, "y": 0, "type": "empty" },
+        { "x": 7, "y": 0, "type": "empty" },
+        { "x": 8, "y": 0, "type": "stairs", "targetFloor": 4 },
+        { "x": 8, "y": 6, "type": "chest", "rewards": { "spiritStone": [50, 85] } }
+      ]
+    },
+    {
+      "floor": 4,
+      "name": "四层·镇魔台",
+      "theme": "void",
+      "background": "tower-floor-4.svg",
+      "lore": "镇魔台上石傀徘徊，推箱入阵方可开门。",
+      "objective": "推箱开锁，击败鼠王，登第五层。",
+      "grid": { "width": 12, "height": 10 },
+      "cells": [
+        { "x": 1, "y": 8, "type": "start" },
+        { "x": 1, "y": 7, "type": "empty" },
+        { "x": 1, "y": 6, "type": "empty" },
+        { "x": 2, "y": 6, "type": "empty" },
+        { "x": 3, "y": 6, "type": "combat", "encounterId": "rock_golem", "enemyCount": 1 },
+        { "x": 4, "y": 6, "type": "empty" },
+        { "x": 5, "y": 6, "type": "empty" },
+        { "x": 6, "y": 6, "type": "puzzle", "puzzleId": "f4_push", "puzzleKind": "push", "label": "推箱阵", "opensDoorIds": ["f4_gate"], "push": { "width": 5, "height": 5, "walls": [[0,0],[1,0],[2,0],[3,0],[4,0],[0,1],[4,1],[0,2],[4,2],[0,3],[4,3],[0,4],[1,4],[2,4],[3,4],[4,4]], "boxes": [[2,2]], "targets": [[2,3]], "player": { "x": 1, "y": 2 } } },
+        { "x": 7, "y": 6, "type": "npc", "npcId": "golem_4", "label": "石傀" },
+        { "x": 8, "y": 6, "type": "combat", "encounterId": "plague_rat_king", "enemyCount": 1 },
+        { "x": 6, "y": 5, "type": "empty" },
+        { "x": 6, "y": 4, "type": "empty" },
+        { "x": 6, "y": 3, "type": "empty" },
+        { "x": 6, "y": 2, "type": "heal", "label": "镇魔泉" },
+        { "x": 6, "y": 1, "type": "empty" },
+        { "x": 6, "y": 0, "type": "door", "doorId": "f4_gate", "label": "镇魔门" },
+        { "x": 7, "y": 0, "type": "empty" },
+        { "x": 8, "y": 0, "type": "empty" },
+        { "x": 9, "y": 0, "type": "stairs", "targetFloor": 5 },
+        { "x": 9, "y": 6, "type": "chest", "rewards": { "spiritStone": [75, 130] } }
+      ]
+    },
+    {
+      "floor": 5,
+      "name": "五层·锁妖核心",
+      "theme": "core",
+      "background": "tower-floor-5.svg",
+      "lore": "塔主幻影镇守封印核心，此战定去留。",
+      "objective": "击败塔主幻影，完成闯塔。",
+      "grid": { "width": 9, "height": 9 },
+      "cells": [
+        { "x": 4, "y": 7, "type": "start" },
+        { "x": 4, "y": 6, "type": "empty" },
+        { "x": 3, "y": 6, "type": "empty" },
+        { "x": 5, "y": 6, "type": "empty" },
+        { "x": 4, "y": 5, "type": "npc", "npcId": "tower_lord", "label": "幻影" },
+        { "x": 2, "y": 5, "type": "combat", "encounterId": "rock_golem", "enemyCount": 1 },
+        { "x": 6, "y": 5, "type": "combat", "encounterId": "thunder_bat", "enemyCount": 1 },
+        { "x": 4, "y": 4, "type": "heal", "label": "封印泉" },
+        { "x": 4, "y": 3, "type": "combat", "encounterId": "plague_rat_king", "enemyCount": 1 },
+        { "x": 4, "y": 2, "type": "chest", "rewards": { "spiritStone": [100, 180] } },
+        { "x": 4, "y": 1, "type": "empty" },
+        { "x": 4, "y": 0, "type": "boss", "encounterId": "bandit_cultivator", "enemyCount": 2, "label": "塔主" }
+      ]
+    }
+  ]
+}

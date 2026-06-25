@@ -1,0 +1,372 @@
+{
+  "generatedAt": "2026-05-19T08:28:25.092Z",
+  "currency": "灵石",
+  "sellRarities": [
+    "平凡",
+    "珍品"
+  ],
+  "items": [
+    {
+      "templateId": "herb_001",
+      "name": "金针草",
+      "type": "药草",
+      "rarity": "平凡",
+      "buyPrice": 30,
+      "herbMaterialValue": 44
+    },
+    {
+      "templateId": "herb_002",
+      "name": "青藤叶",
+      "type": "药草",
+      "rarity": "平凡",
+      "buyPrice": 30,
+      "herbMaterialValue": 44
+    },
+    {
+      "templateId": "herb_003",
+      "name": "寒水芝",
+      "type": "药草",
+      "rarity": "平凡",
+      "buyPrice": 30,
+      "herbMaterialValue": 44
+    },
+    {
+      "templateId": "herb_004",
+      "name": "赤焰花",
+      "type": "药草",
+      "rarity": "平凡",
+      "buyPrice": 30,
+      "herbMaterialValue": 42
+    },
+    {
+      "templateId": "herb_005",
+      "name": "厚土参",
+      "type": "药草",
+      "rarity": "平凡",
+      "buyPrice": 30,
+      "herbMaterialValue": 46
+    },
+    {
+      "templateId": "herb_010",
+      "name": "阴阳草",
+      "type": "药草",
+      "rarity": "珍品",
+      "buyPrice": 75,
+      "herbMaterialValue": 72
+    },
+    {
+      "templateId": "cald_001",
+      "name": "陶制药鼎",
+      "type": "药鼎",
+      "rarity": "平凡",
+      "buyPrice": 200
+    },
+    {
+      "templateId": "cald_010",
+      "name": "青铜药鼎",
+      "type": "药鼎",
+      "rarity": "珍品",
+      "buyPrice": 500
+    },
+    {
+      "templateId": "fire_001",
+      "name": "凡火",
+      "type": "丹火",
+      "rarity": "平凡",
+      "buyPrice": 150,
+      "fuelMax": 300
+    },
+    {
+      "templateId": "fire_010",
+      "name": "灵火",
+      "type": "丹火",
+      "rarity": "珍品",
+      "buyPrice": 375,
+      "fuelMax": 600
+    },
+    {
+      "templateId": "eq_iron_sword",
+      "name": "铁脊剑",
+      "type": "装备",
+      "rarity": "平凡",
+      "buyPrice": 280
+    },
+    {
+      "templateId": "eq_wind_boots",
+      "name": "追风履",
+      "type": "装备",
+      "rarity": "平凡",
+      "buyPrice": 220
+    },
+    {
+      "templateId": "eq_jade_robe",
+      "name": "青玉法袍",
+      "type": "装备",
+      "rarity": "珍品",
+      "buyPrice": 520
+    },
+    {
+      "templateId": "eq_thunder_pendant",
+      "name": "雷纹玉佩",
+      "type": "装备",
+      "rarity": "珍品",
+      "buyPrice": 480
+    },
+    {
+      "templateId": "eq_guard_belt",
+      "name": "铁卫腰带",
+      "type": "装备",
+      "rarity": "珍品",
+      "buyPrice": 450
+    },
+    {
+      "templateId": "eq_1_weapon_zhen",
+      "name": "灵筑基剑",
+      "type": "装备",
+      "rarity": "珍品",
+      "buyPrice": 680
+    },
+    {
+      "templateId": "eq_2_treasure_xi",
+      "name": "玄金丹珠",
+      "type": "装备",
+      "rarity": "稀有",
+      "buyPrice": 1200
+    }
+  ],
+  "pillRecipes": [
+    {
+      "pillId": "pill_001",
+      "name": "金相丹",
+      "rarity": "平凡",
+      "buyPrice": 80,
+      "liquidText": "金10",
+      "effectSummary": "金属性 +3（1小时）",
+      "hint": "纯金药液"
+    },
+    {
+      "pillId": "pill_002",
+      "name": "木相丹",
+      "rarity": "平凡",
+      "buyPrice": 80,
+      "liquidText": "木10",
+      "effectSummary": "木属性 +3（1小时）",
+      "hint": "纯木药液"
+    },
+    {
+      "pillId": "pill_003",
+      "name": "水相丹",
+      "rarity": "平凡",
+      "buyPrice": 80,
+      "liquidText": "水10",
+      "effectSummary": "水属性 +3（1小时）",
+      "hint": "纯水药液"
+    },
+    {
+      "pillId": "pill_004",
+      "name": "火相丹",
+      "rarity": "平凡",
+      "buyPrice": 80,
+      "liquidText": "火10",
+      "effectSummary": "火属性 +3（1小时）",
+      "hint": "纯火药液"
+    },
+    {
+      "pillId": "pill_005",
+      "name": "土相丹",
+      "rarity": "平凡",
+      "buyPrice": 80,
+      "liquidText": "土10",
+      "effectSummary": "土属性 +3（1小时）",
+      "hint": "纯土药液"
+    },
+    {
+      "pillId": "pill_100",
+      "name": "引气丹",
+      "rarity": "平凡",
+      "buyPrice": 75,
+      "directBuyPrice": 125,
+      "liquidText": "金2 木2 水2 火2 土2",
+      "effectSummary": "经验 +15",
+      "hint": "五行均衡，最易上手"
+    },
+    {
+      "pillId": "pill_101",
+      "name": "固元丹",
+      "rarity": "平凡",
+      "buyPrice": 82,
+      "directBuyPrice": 135,
+      "liquidText": "土5",
+      "effectSummary": "经验 +25",
+      "hint": "仅土系，药材投入少"
+    },
+    {
+      "pillId": "pill_102",
+      "name": "清心丹",
+      "rarity": "平凡",
+      "buyPrice": 105,
+      "directBuyPrice": 168,
+      "liquidText": "木4 水4",
+      "effectSummary": "经验 +30，水木属性+1（30分钟）",
+      "hint": "双属性丹方"
+    },
+    {
+      "pillId": "pill_103",
+      "name": "养气丹",
+      "rarity": "平凡",
+      "buyPrice": 88,
+      "directBuyPrice": 145,
+      "liquidText": "木3 水3",
+      "effectSummary": "经验 +20",
+      "hint": "木水各三"
+    },
+    {
+      "pillId": "pill_104",
+      "name": "暖脉丹",
+      "rarity": "平凡",
+      "buyPrice": 78,
+      "directBuyPrice": 128,
+      "liquidText": "火3 阳2",
+      "effectSummary": "经验 +18",
+      "hint": "火阳温补"
+    },
+    {
+      "pillId": "pill_salve_hp",
+      "name": "止血散",
+      "rarity": "平凡",
+      "buyPrice": 18,
+      "directBuyPrice": 28,
+      "liquidText": "木3 水2 土2",
+      "effectSummary": "恢复120气血",
+      "hint": "前期固定回复，价廉"
+    },
+    {
+      "pillId": "pill_salve_mp",
+      "name": "清露丹",
+      "rarity": "平凡",
+      "buyPrice": 16,
+      "directBuyPrice": 26,
+      "liquidText": "水5 阴阳各1",
+      "effectSummary": "恢复90灵力",
+      "hint": "前期固定回复"
+    },
+    {
+      "pillId": "pill_salve_both",
+      "name": "小还丹",
+      "rarity": "平凡",
+      "buyPrice": 32,
+      "directBuyPrice": 48,
+      "liquidText": "五行轻和",
+      "effectSummary": "固定恢复气血与灵力",
+      "hint": "前期双补"
+    },
+    {
+      "pillId": "pill_heal_hp",
+      "name": "回春丹",
+      "rarity": "珍品",
+      "buyPrice": 68,
+      "directBuyPrice": 98,
+      "liquidText": "木4 水4 土2",
+      "effectSummary": "恢复约32%气血",
+      "hint": "中后期百分比回复"
+    },
+    {
+      "pillId": "pill_heal_mp",
+      "name": "聚灵丹",
+      "rarity": "珍品",
+      "buyPrice": 65,
+      "directBuyPrice": 92,
+      "liquidText": "水6 阴2 阳2",
+      "effectSummary": "恢复约38%灵力",
+      "hint": "中后期百分比回复"
+    },
+    {
+      "pillId": "pill_heal_both",
+      "name": "复元丹",
+      "rarity": "稀有",
+      "buyPrice": 145,
+      "directBuyPrice": 210,
+      "liquidText": "五行均衡",
+      "effectSummary": "气血灵力各约28%",
+      "hint": "筑基后双补"
+    },
+    {
+      "pillId": "pill_elixir_hp",
+      "name": "九转还魂丹",
+      "rarity": "稀有",
+      "buyPrice": 320,
+      "directBuyPrice": 460,
+      "liquidText": "水木为主",
+      "effectSummary": "恢复约52%气血",
+      "hint": "金丹期，百宝阁直购为主"
+    },
+    {
+      "pillId": "pill_elixir_mp",
+      "name": "太虚聚灵丹",
+      "rarity": "稀有",
+      "buyPrice": 300,
+      "directBuyPrice": 430,
+      "liquidText": "水阴阳",
+      "effectSummary": "恢复约55%灵力",
+      "hint": "金丹期高阶回复"
+    },
+    {
+      "pillId": "pill_elixir_both",
+      "name": "天地同春丹",
+      "rarity": "传说",
+      "buyPrice": 520,
+      "directBuyPrice": 750,
+      "liquidText": "五行圆满",
+      "effectSummary": "气血灵力各约45%",
+      "hint": "元婴期至宝，仅直购"
+    },
+    {
+      "pillId": "pill_battle_power",
+      "name": "力战丹",
+      "rarity": "珍品",
+      "buyPrice": 120,
+      "directBuyPrice": 180,
+      "liquidText": "金8 火6 土4",
+      "effectSummary": "力量+4 耐力+2（1小时）",
+      "hint": "需修为二层及以上",
+      "minLayer": 2
+    },
+    {
+      "pillId": "pill_battle_arcane",
+      "name": "凝神丹",
+      "rarity": "珍品",
+      "buyPrice": 118,
+      "directBuyPrice": 175,
+      "liquidText": "水8 阴4 阳4",
+      "effectSummary": "灵力+5 精神+3（1小时）",
+      "hint": "需修为二层及以上",
+      "minLayer": 2
+    },
+    {
+      "pillId": "pill_battle_swift",
+      "name": "疾风丹",
+      "rarity": "稀有",
+      "buyPrice": 150,
+      "directBuyPrice": 220,
+      "liquidText": "木6 阳6",
+      "effectSummary": "敏捷+6（45分钟）",
+      "hint": "需修为二层及以上",
+      "minLayer": 2
+    },
+    {
+      "pillId": "pill_099",
+      "name": "杂色丹（区间）",
+      "rarity": "平凡",
+      "buyPrice": 0,
+      "liquidText": "五行之和 5～29，阴阳为0",
+      "effectSummary": "经验 +20，随机属性",
+      "hint": "区间丹，仅可自炼",
+      "buyable": false
+    }
+  ],
+  "recycle": {
+    "wastePillId": "pill_000",
+    "rate": 0.1,
+    "note": "废丹回收 = 本炉 herbMaterialValue 之和 × rate"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "xiuxianliandan",
+  "private": true,
+  "scripts": {
+    "assets:optimize": "node scripts/optimize-game-assets.mjs",
+    "assets:gen-cave": "node scripts/gen-cave-dwelling-assets.mjs && npm run assets:optimize",
+    "assets:cursor": "node scripts/copy-cursor-asset.mjs",
+    "assets:portraits": "node scripts/gen-portrait-assets.mjs",
+    "assets:portraits:ai": "node scripts/gen-portrait-ai-assets.mjs && npm run assets:optimize",
+    "assets:portraits:prompts": "node scripts/gen-portrait-ai-assets.mjs --prompts",
+    "assets:combat": "node scripts/gen-combat-assets.mjs",
+    "assets:bgm": "node scripts/gen-bgm.mjs",
+    "assets:login": "node scripts/gen-login-assets.mjs",
+    "assets:sects": "node scripts/gen-sect-assets.mjs",
+    "assets:sects:force": "node scripts/gen-sect-assets.mjs --force",
+    "assets:sects:ai": "node scripts/gen-sect-ai-assets.mjs && npm run assets:optimize",
+    "assets:world:ai": "node scripts/gen-world-ai-assets.mjs && npm run assets:optimize",
+    "assets:world:prompts": "node scripts/gen-world-ai-assets.mjs --prompts",
+    "gen:equipment": "node scripts/gen-equipment-templates.mjs",
+    "patch:realm-equipment": "node scripts/patch-secret-realm-equipment.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5"
+  }
+}

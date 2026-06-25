@@ -1,0 +1,77 @@
+# ========== 依赖 ==========
+node_modules/
+
+# ========== 环境变量与密钥（勿提交） ==========
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ========== 构建产物 ==========
+dist/
+dist-ssr/
+build/
+out/
+client/release/
+client/android/app/build/
+client/android/.gradle/
+client/android/build/
+client/android/local.properties
+.vite/
+.cache/
+*.tsbuildinfo
+
+# ========== 日志与调试 ==========
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ========== 本地覆盖配置 ==========
+*.local
+
+# ========== 操作系统 ==========
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ========== 编辑器 / IDE ==========
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ========== 测试与覆盖率 ==========
+coverage/
+.nyc_output/
+
+# ========== 服务端运行时数据 ==========
+server/data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ========== 临时文件 ==========
+*.tmp
+*.temp
+*~
+.#*
+
+# ========== Cursor / 本地工具缓存（若出现在项目内） ==========
+.cursor/

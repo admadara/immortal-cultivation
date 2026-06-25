@@ -1,0 +1,11 @@
+{
+  "appId": "com.xiuxianliandan.app",
+  "appName": "修仙炼丹",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

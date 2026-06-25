@@ -1,0 +1,11 @@
+{
+  "rootElements": ["金", "木", "水", "火", "土"],
+  "initialRoots": { "minCount": 1, "maxCount": 5, "perfectionMin": 1, "perfectionMax": 100 },
+  "perfectionCap": 100,
+  "perfectionFloor": 1,
+  "realmOrder": ["练气", "筑基", "金丹", "元婴", "化神", "炼虚", "合体", "大乘", "渡劫"],
+  "injuryClear": {
+    "spiritStonePerInjury": 50,
+    "note": "支付灵石可立即驱散探索负面（经验惩罚类）；灵根已扣减不恢复。未驱散则按 durationSec 到期自动消失"
+  }
+}

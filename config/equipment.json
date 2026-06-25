@@ -1,0 +1,2770 @@
+{
+  "slots": [
+    {
+      "id": "weapon",
+      "name": "武器"
+    },
+    {
+      "id": "belt",
+      "name": "腰带"
+    },
+    {
+      "id": "clothes",
+      "name": "衣服"
+    },
+    {
+      "id": "pendant",
+      "name": "玉佩"
+    },
+    {
+      "id": "shoes",
+      "name": "鞋子"
+    },
+    {
+      "id": "treasure",
+      "name": "法宝"
+    }
+  ],
+  "spellLevelScale": {
+    "powerPerLevel": 0.1,
+    "mpPerLevel": 0.06,
+    "hitPerLevel": 0.012,
+    "maxSpellLevel": 10
+  },
+  "templates": [
+    {
+      "id": "eq_iron_sword",
+      "name": "铁脊剑",
+      "slot": "weapon",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "力量": 4,
+        "敏捷": 1
+      },
+      "spellLevels": {
+        "spell_body_strike": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_jade_robe",
+      "name": "青玉法袍",
+      "slot": "clothes",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "灵力": 5,
+        "精神": 3,
+        "耐力": 2
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_wind_boots",
+      "name": "追风履",
+      "slot": "shoes",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "敏捷": 5,
+        "耐力": 2
+      },
+      "spellLevels": {
+        "spell_wind_step": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_thunder_pendant",
+      "name": "雷纹玉佩",
+      "slot": "pendant",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "精神": 4,
+        "灵力": 2
+      },
+      "spellLevels": {
+        "spell_soul_lance": 1
+      },
+      "legacy": true,
+      "aliases": [
+        "eq_thunder_crown"
+      ]
+    },
+    {
+      "id": "eq_guard_belt",
+      "name": "铁卫腰带",
+      "slot": "belt",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "耐力": 6,
+        "力量": 2
+      },
+      "spellLevels": {
+        "spell_iron_guard": 1,
+        "spell_body_strike": 1
+      },
+      "legacy": true,
+      "aliases": [
+        "eq_guard_bracelet"
+      ]
+    },
+    {
+      "id": "eq_spirit_orb",
+      "name": "蕴灵珠",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "灵力": 8,
+        "精神": 5
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2,
+        "spell_soul_lance": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_wolf_fang_blade",
+      "name": "狼牙短刃",
+      "slot": "weapon",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "力量": 5,
+        "敏捷": 3
+      },
+      "spellLevels": {
+        "spell_body_strike": 2
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_spirit_vine_staff",
+      "name": "青藤灵杖",
+      "slot": "weapon",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "灵力": 6,
+        "精神": 2
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_moss_toad_amulet",
+      "name": "苔蟾灵佩",
+      "slot": "pendant",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "精神": 3,
+        "灵力": 2,
+        "耐力": 2
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_plague_mask",
+      "name": "疫瘴面罩",
+      "slot": "pendant",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "灵力": 4,
+        "精神": 4,
+        "耐力": 2
+      },
+      "spellLevels": {
+        "spell_soul_lance": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_iron_boar_belt",
+      "name": "刚鬃束腰",
+      "slot": "belt",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "耐力": 5,
+        "力量": 4
+      },
+      "spellLevels": {
+        "spell_body_strike": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_salamander_mail",
+      "name": "火蜥鳞甲",
+      "slot": "clothes",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "耐力": 6,
+        "灵力": 4
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1,
+        "spell_iron_guard": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_golem_heart_belt",
+      "name": "石兽之心腰带",
+      "slot": "belt",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "耐力": 8,
+        "力量": 3
+      },
+      "spellLevels": {
+        "spell_iron_guard": 2
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_blood_mantis_gauntlet",
+      "name": "血镰护手",
+      "slot": "weapon",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "敏捷": 7,
+        "力量": 4
+      },
+      "spellLevels": {
+        "spell_wind_step": 1,
+        "spell_body_strike": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_frost_yak_boots",
+      "name": "寒牦踏雪履",
+      "slot": "shoes",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "耐力": 6,
+        "敏捷": 4
+      },
+      "spellLevels": {
+        "spell_soul_lance": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_thunder_hawk_feather",
+      "name": "雷鹏羽饰",
+      "slot": "pendant",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "灵力": 7,
+        "敏捷": 5
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2,
+        "spell_soul_lance": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_ember_tiger_cloak",
+      "name": "炎纹虎皮氅",
+      "slot": "clothes",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "力量": 6,
+        "耐力": 5,
+        "灵力": 3
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2,
+        "spell_body_strike": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_bone_specter_ring",
+      "name": "白骨指环",
+      "slot": "pendant",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "精神": 6,
+        "灵力": 3
+      },
+      "spellLevels": {
+        "spell_soul_lance": 2
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_coral_serpent_blade",
+      "name": "珊瑚蛇牙刃",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "敏捷": 9,
+        "灵力": 6
+      },
+      "spellLevels": {
+        "spell_soul_lance": 2,
+        "spell_wind_step": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_serpent_scale_armor",
+      "name": "金鳞软甲",
+      "slot": "clothes",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "耐力": 8,
+        "敏捷": 6
+      },
+      "spellLevels": {
+        "spell_wind_step": 2,
+        "spell_iron_guard": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_void_essence_orb",
+      "name": "虚影凝珠",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "灵力": 10,
+        "精神": 8
+      },
+      "spellLevels": {
+        "spell_soul_lance": 3
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_mad_alchemist_cauldron",
+      "name": "残破丹炉印",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "灵力": 9,
+        "精神": 7,
+        "耐力": 4
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2,
+        "spell_soul_lance": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_lava_golem_bracer",
+      "name": "熔岩臂铠",
+      "slot": "belt",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "耐力": 10,
+        "力量": 6
+      },
+      "spellLevels": {
+        "spell_iron_guard": 2,
+        "spell_body_strike": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_drake_scale_mail",
+      "name": "龙鳞战衣",
+      "slot": "clothes",
+      "rarity": "传说",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "耐力": 12,
+        "力量": 8,
+        "灵力": 6
+      },
+      "spellLevels": {
+        "spell_soul_lance": 2,
+        "spell_iron_guard": 2
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_void_crow_mask",
+      "name": "虚空鸦面",
+      "slot": "pendant",
+      "rarity": "传说",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "精神": 12,
+        "灵力": 10,
+        "敏捷": 5
+      },
+      "spellLevels": {
+        "spell_soul_lance": 3,
+        "spell_mana_bolt": 2
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_chaos_lotus_seed",
+      "name": "混沌莲种",
+      "slot": "treasure",
+      "rarity": "仙珍",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "灵力": 18,
+        "精神": 14,
+        "力量": 6
+      },
+      "spellLevels": {
+        "spell_soul_lance": 3,
+        "spell_mana_bolt": 3
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_guiwang_blood_blade",
+      "name": "血煞魔刃",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "力量": 10,
+        "耐力": 4
+      },
+      "spellLevels": {
+        "spell_body_strike": 2,
+        "spell_combat_war_cry": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_qingyun_storm_rod",
+      "name": "惊雷杖",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "灵力": 11,
+        "精神": 5
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 3,
+        "spell_soul_lance": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_chanxin_mercy_beads",
+      "name": "慈悲念珠",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "精神": 10,
+        "耐力": 6
+      },
+      "spellLevels": {
+        "spell_chanxin_mercy": 1,
+        "spell_chanxin_dharma_shield": 1
+      },
+      "legacy": true
+    },
+    {
+      "id": "eq_0_weapon_ping",
+      "name": "练气枪",
+      "slot": "weapon",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "力量": 3,
+        "敏捷": 2
+      }
+    },
+    {
+      "id": "eq_0_weapon_zhen",
+      "name": "灵练气枪",
+      "slot": "weapon",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "力量": 5,
+        "敏捷": 4
+      }
+    },
+    {
+      "id": "eq_0_belt_ping",
+      "name": "练气缠腰",
+      "slot": "belt",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "耐力": 3,
+        "力量": 2
+      }
+    },
+    {
+      "id": "eq_0_belt_zhen",
+      "name": "灵练气缠腰",
+      "slot": "belt",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "耐力": 5,
+        "力量": 4
+      }
+    },
+    {
+      "id": "eq_0_clothes_ping",
+      "name": "练气衫",
+      "slot": "clothes",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "耐力": 3,
+        "精神": 2
+      }
+    },
+    {
+      "id": "eq_0_clothes_zhen",
+      "name": "灵练气衫",
+      "slot": "clothes",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "耐力": 5,
+        "精神": 4
+      }
+    },
+    {
+      "id": "eq_0_pendant_ping",
+      "name": "练气环佩",
+      "slot": "pendant",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "精神": 3,
+        "灵力": 2
+      }
+    },
+    {
+      "id": "eq_0_pendant_zhen",
+      "name": "灵练气环佩",
+      "slot": "pendant",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "精神": 5,
+        "灵力": 4
+      }
+    },
+    {
+      "id": "eq_0_shoes_ping",
+      "name": "练气步云鞋",
+      "slot": "shoes",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "敏捷": 3,
+        "耐力": 2
+      }
+    },
+    {
+      "id": "eq_0_shoes_zhen",
+      "name": "灵练气步云鞋",
+      "slot": "shoes",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "敏捷": 5,
+        "耐力": 4
+      }
+    },
+    {
+      "id": "eq_0_treasure_ping",
+      "name": "练气铃",
+      "slot": "treasure",
+      "rarity": "平凡",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "灵力": 3,
+        "精神": 2
+      }
+    },
+    {
+      "id": "eq_0_treasure_zhen",
+      "name": "灵练气铃",
+      "slot": "treasure",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minRealmId": 0,
+      "statBonus": {
+        "灵力": 5,
+        "精神": 4
+      }
+    },
+    {
+      "id": "eq_1_weapon_ping",
+      "name": "筑基枪",
+      "slot": "weapon",
+      "rarity": "平凡",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "力量": 5,
+        "敏捷": 4
+      }
+    },
+    {
+      "id": "eq_1_weapon_zhen",
+      "name": "灵筑基枪",
+      "slot": "weapon",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "力量": 7,
+        "敏捷": 6
+      }
+    },
+    {
+      "id": "eq_1_weapon_xi",
+      "name": "玄筑基枪",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "力量": 10,
+        "敏捷": 9
+      },
+      "spellLevels": {
+        "spell_body_strike": 1
+      }
+    },
+    {
+      "id": "eq_1_belt_ping",
+      "name": "筑基缠腰",
+      "slot": "belt",
+      "rarity": "平凡",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "耐力": 5,
+        "力量": 4
+      }
+    },
+    {
+      "id": "eq_1_belt_zhen",
+      "name": "灵筑基缠腰",
+      "slot": "belt",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "耐力": 7,
+        "力量": 6
+      }
+    },
+    {
+      "id": "eq_1_belt_xi",
+      "name": "玄筑基缠腰",
+      "slot": "belt",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "耐力": 10,
+        "力量": 9
+      }
+    },
+    {
+      "id": "eq_1_clothes_ping",
+      "name": "筑基衫",
+      "slot": "clothes",
+      "rarity": "平凡",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "耐力": 5,
+        "精神": 4
+      }
+    },
+    {
+      "id": "eq_1_clothes_zhen",
+      "name": "灵筑基衫",
+      "slot": "clothes",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "耐力": 7,
+        "精神": 6
+      }
+    },
+    {
+      "id": "eq_1_clothes_xi",
+      "name": "玄筑基衫",
+      "slot": "clothes",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "耐力": 10,
+        "精神": 9
+      }
+    },
+    {
+      "id": "eq_1_pendant_ping",
+      "name": "筑基环佩",
+      "slot": "pendant",
+      "rarity": "平凡",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "精神": 5,
+        "灵力": 4
+      }
+    },
+    {
+      "id": "eq_1_pendant_zhen",
+      "name": "灵筑基环佩",
+      "slot": "pendant",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "精神": 7,
+        "灵力": 6
+      }
+    },
+    {
+      "id": "eq_1_pendant_xi",
+      "name": "玄筑基环佩",
+      "slot": "pendant",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "精神": 10,
+        "灵力": 9
+      }
+    },
+    {
+      "id": "eq_1_shoes_ping",
+      "name": "筑基步云鞋",
+      "slot": "shoes",
+      "rarity": "平凡",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "敏捷": 5,
+        "耐力": 4
+      }
+    },
+    {
+      "id": "eq_1_shoes_zhen",
+      "name": "灵筑基步云鞋",
+      "slot": "shoes",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "敏捷": 7,
+        "耐力": 6
+      }
+    },
+    {
+      "id": "eq_1_shoes_xi",
+      "name": "玄筑基步云鞋",
+      "slot": "shoes",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "敏捷": 10,
+        "耐力": 9
+      }
+    },
+    {
+      "id": "eq_1_treasure_ping",
+      "name": "筑基铃",
+      "slot": "treasure",
+      "rarity": "平凡",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "灵力": 5,
+        "精神": 4
+      }
+    },
+    {
+      "id": "eq_1_treasure_zhen",
+      "name": "灵筑基铃",
+      "slot": "treasure",
+      "rarity": "珍品",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "灵力": 7,
+        "精神": 6
+      }
+    },
+    {
+      "id": "eq_1_treasure_xi",
+      "name": "玄筑基铃",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minRealmId": 1,
+      "statBonus": {
+        "灵力": 10,
+        "精神": 9
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1
+      }
+    },
+    {
+      "id": "eq_2_weapon_ping",
+      "name": "金丹枪",
+      "slot": "weapon",
+      "rarity": "平凡",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "力量": 7,
+        "敏捷": 6
+      }
+    },
+    {
+      "id": "eq_2_weapon_zhen",
+      "name": "灵金丹枪",
+      "slot": "weapon",
+      "rarity": "珍品",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "力量": 9,
+        "敏捷": 8
+      }
+    },
+    {
+      "id": "eq_2_weapon_xi",
+      "name": "玄金丹枪",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "力量": 12,
+        "敏捷": 11
+      },
+      "spellLevels": {
+        "spell_body_strike": 1
+      }
+    },
+    {
+      "id": "eq_2_belt_ping",
+      "name": "金丹缠腰",
+      "slot": "belt",
+      "rarity": "平凡",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "耐力": 7,
+        "力量": 6
+      }
+    },
+    {
+      "id": "eq_2_belt_zhen",
+      "name": "灵金丹缠腰",
+      "slot": "belt",
+      "rarity": "珍品",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "耐力": 9,
+        "力量": 8
+      }
+    },
+    {
+      "id": "eq_2_belt_xi",
+      "name": "玄金丹缠腰",
+      "slot": "belt",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "耐力": 12,
+        "力量": 11
+      }
+    },
+    {
+      "id": "eq_2_clothes_ping",
+      "name": "金丹衫",
+      "slot": "clothes",
+      "rarity": "平凡",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "耐力": 7,
+        "精神": 6
+      }
+    },
+    {
+      "id": "eq_2_clothes_zhen",
+      "name": "灵金丹衫",
+      "slot": "clothes",
+      "rarity": "珍品",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "耐力": 9,
+        "精神": 8
+      }
+    },
+    {
+      "id": "eq_2_clothes_xi",
+      "name": "玄金丹衫",
+      "slot": "clothes",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "耐力": 12,
+        "精神": 11
+      },
+      "spellLevels": {
+        "spell_iron_guard": 1
+      }
+    },
+    {
+      "id": "eq_2_pendant_ping",
+      "name": "金丹环佩",
+      "slot": "pendant",
+      "rarity": "平凡",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "精神": 7,
+        "灵力": 6
+      }
+    },
+    {
+      "id": "eq_2_pendant_zhen",
+      "name": "灵金丹环佩",
+      "slot": "pendant",
+      "rarity": "珍品",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "精神": 9,
+        "灵力": 8
+      }
+    },
+    {
+      "id": "eq_2_pendant_xi",
+      "name": "玄金丹环佩",
+      "slot": "pendant",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "精神": 12,
+        "灵力": 11
+      }
+    },
+    {
+      "id": "eq_2_shoes_ping",
+      "name": "金丹步云鞋",
+      "slot": "shoes",
+      "rarity": "平凡",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "敏捷": 7,
+        "耐力": 6
+      }
+    },
+    {
+      "id": "eq_2_shoes_zhen",
+      "name": "灵金丹步云鞋",
+      "slot": "shoes",
+      "rarity": "珍品",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "敏捷": 9,
+        "耐力": 8
+      }
+    },
+    {
+      "id": "eq_2_shoes_xi",
+      "name": "玄金丹步云鞋",
+      "slot": "shoes",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "敏捷": 12,
+        "耐力": 11
+      }
+    },
+    {
+      "id": "eq_2_treasure_ping",
+      "name": "金丹铃",
+      "slot": "treasure",
+      "rarity": "平凡",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "灵力": 7,
+        "精神": 6
+      }
+    },
+    {
+      "id": "eq_2_treasure_zhen",
+      "name": "灵金丹铃",
+      "slot": "treasure",
+      "rarity": "珍品",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "灵力": 9,
+        "精神": 8
+      }
+    },
+    {
+      "id": "eq_2_treasure_xi",
+      "name": "玄金丹铃",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minRealmId": 2,
+      "statBonus": {
+        "灵力": 12,
+        "精神": 11
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1
+      }
+    },
+    {
+      "id": "eq_3_weapon_zhen",
+      "name": "灵元婴枪",
+      "slot": "weapon",
+      "rarity": "珍品",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "力量": 11,
+        "敏捷": 10
+      }
+    },
+    {
+      "id": "eq_3_weapon_xi",
+      "name": "玄元婴枪",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "力量": 14,
+        "敏捷": 13
+      },
+      "spellLevels": {
+        "spell_body_strike": 1
+      }
+    },
+    {
+      "id": "eq_3_weapon_chuan",
+      "name": "天元婴枪",
+      "slot": "weapon",
+      "rarity": "传说",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "力量": 18,
+        "敏捷": 17
+      },
+      "spellLevels": {
+        "spell_body_strike": 2
+      }
+    },
+    {
+      "id": "eq_3_belt_zhen",
+      "name": "灵元婴缠腰",
+      "slot": "belt",
+      "rarity": "珍品",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "耐力": 11,
+        "力量": 10
+      }
+    },
+    {
+      "id": "eq_3_belt_xi",
+      "name": "玄元婴缠腰",
+      "slot": "belt",
+      "rarity": "稀有",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "耐力": 14,
+        "力量": 13
+      }
+    },
+    {
+      "id": "eq_3_belt_chuan",
+      "name": "天元婴缠腰",
+      "slot": "belt",
+      "rarity": "传说",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "耐力": 18,
+        "力量": 17
+      }
+    },
+    {
+      "id": "eq_3_clothes_zhen",
+      "name": "灵元婴衫",
+      "slot": "clothes",
+      "rarity": "珍品",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "耐力": 11,
+        "精神": 10
+      }
+    },
+    {
+      "id": "eq_3_clothes_xi",
+      "name": "玄元婴衫",
+      "slot": "clothes",
+      "rarity": "稀有",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "耐力": 14,
+        "精神": 13
+      },
+      "spellLevels": {
+        "spell_iron_guard": 1
+      }
+    },
+    {
+      "id": "eq_3_clothes_chuan",
+      "name": "天元婴衫",
+      "slot": "clothes",
+      "rarity": "传说",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "耐力": 18,
+        "精神": 17
+      }
+    },
+    {
+      "id": "eq_3_pendant_zhen",
+      "name": "灵元婴环佩",
+      "slot": "pendant",
+      "rarity": "珍品",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "精神": 11,
+        "灵力": 10
+      }
+    },
+    {
+      "id": "eq_3_pendant_xi",
+      "name": "玄元婴环佩",
+      "slot": "pendant",
+      "rarity": "稀有",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "精神": 14,
+        "灵力": 13
+      }
+    },
+    {
+      "id": "eq_3_pendant_chuan",
+      "name": "天元婴环佩",
+      "slot": "pendant",
+      "rarity": "传说",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "精神": 18,
+        "灵力": 17
+      },
+      "spellLevels": {
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_3_shoes_zhen",
+      "name": "灵元婴步云鞋",
+      "slot": "shoes",
+      "rarity": "珍品",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "敏捷": 11,
+        "耐力": 10
+      }
+    },
+    {
+      "id": "eq_3_shoes_xi",
+      "name": "玄元婴步云鞋",
+      "slot": "shoes",
+      "rarity": "稀有",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "敏捷": 14,
+        "耐力": 13
+      }
+    },
+    {
+      "id": "eq_3_shoes_chuan",
+      "name": "天元婴步云鞋",
+      "slot": "shoes",
+      "rarity": "传说",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "敏捷": 18,
+        "耐力": 17
+      }
+    },
+    {
+      "id": "eq_3_treasure_zhen",
+      "name": "灵元婴铃",
+      "slot": "treasure",
+      "rarity": "珍品",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "灵力": 11,
+        "精神": 10
+      }
+    },
+    {
+      "id": "eq_3_treasure_xi",
+      "name": "玄元婴铃",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "灵力": 14,
+        "精神": 13
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1
+      }
+    },
+    {
+      "id": "eq_3_treasure_chuan",
+      "name": "天元婴铃",
+      "slot": "treasure",
+      "rarity": "传说",
+      "minRealm": "元婴",
+      "minRealmId": 3,
+      "statBonus": {
+        "灵力": 18,
+        "精神": 17
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2,
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_4_weapon_zhen",
+      "name": "灵化神枪",
+      "slot": "weapon",
+      "rarity": "珍品",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "力量": 13,
+        "敏捷": 12
+      }
+    },
+    {
+      "id": "eq_4_weapon_xi",
+      "name": "玄化神枪",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "力量": 16,
+        "敏捷": 15
+      },
+      "spellLevels": {
+        "spell_body_strike": 1
+      }
+    },
+    {
+      "id": "eq_4_weapon_chuan",
+      "name": "天化神枪",
+      "slot": "weapon",
+      "rarity": "传说",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "力量": 20,
+        "敏捷": 19
+      },
+      "spellLevels": {
+        "spell_body_strike": 2
+      }
+    },
+    {
+      "id": "eq_4_belt_zhen",
+      "name": "灵化神缠腰",
+      "slot": "belt",
+      "rarity": "珍品",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "耐力": 13,
+        "力量": 12
+      }
+    },
+    {
+      "id": "eq_4_belt_xi",
+      "name": "玄化神缠腰",
+      "slot": "belt",
+      "rarity": "稀有",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "耐力": 16,
+        "力量": 15
+      }
+    },
+    {
+      "id": "eq_4_belt_chuan",
+      "name": "天化神缠腰",
+      "slot": "belt",
+      "rarity": "传说",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "耐力": 20,
+        "力量": 19
+      }
+    },
+    {
+      "id": "eq_4_clothes_zhen",
+      "name": "灵化神衫",
+      "slot": "clothes",
+      "rarity": "珍品",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "耐力": 13,
+        "精神": 12
+      }
+    },
+    {
+      "id": "eq_4_clothes_xi",
+      "name": "玄化神衫",
+      "slot": "clothes",
+      "rarity": "稀有",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "耐力": 16,
+        "精神": 15
+      },
+      "spellLevels": {
+        "spell_iron_guard": 1
+      }
+    },
+    {
+      "id": "eq_4_clothes_chuan",
+      "name": "天化神衫",
+      "slot": "clothes",
+      "rarity": "传说",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "耐力": 20,
+        "精神": 19
+      }
+    },
+    {
+      "id": "eq_4_pendant_zhen",
+      "name": "灵化神环佩",
+      "slot": "pendant",
+      "rarity": "珍品",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "精神": 13,
+        "灵力": 12
+      }
+    },
+    {
+      "id": "eq_4_pendant_xi",
+      "name": "玄化神环佩",
+      "slot": "pendant",
+      "rarity": "稀有",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "精神": 16,
+        "灵力": 15
+      }
+    },
+    {
+      "id": "eq_4_pendant_chuan",
+      "name": "天化神环佩",
+      "slot": "pendant",
+      "rarity": "传说",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "精神": 20,
+        "灵力": 19
+      },
+      "spellLevels": {
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_4_shoes_zhen",
+      "name": "灵化神步云鞋",
+      "slot": "shoes",
+      "rarity": "珍品",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "敏捷": 13,
+        "耐力": 12
+      }
+    },
+    {
+      "id": "eq_4_shoes_xi",
+      "name": "玄化神步云鞋",
+      "slot": "shoes",
+      "rarity": "稀有",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "敏捷": 16,
+        "耐力": 15
+      }
+    },
+    {
+      "id": "eq_4_shoes_chuan",
+      "name": "天化神步云鞋",
+      "slot": "shoes",
+      "rarity": "传说",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "敏捷": 20,
+        "耐力": 19
+      }
+    },
+    {
+      "id": "eq_4_treasure_zhen",
+      "name": "灵化神铃",
+      "slot": "treasure",
+      "rarity": "珍品",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "灵力": 13,
+        "精神": 12
+      }
+    },
+    {
+      "id": "eq_4_treasure_xi",
+      "name": "玄化神铃",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "灵力": 16,
+        "精神": 15
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1
+      }
+    },
+    {
+      "id": "eq_4_treasure_chuan",
+      "name": "天化神铃",
+      "slot": "treasure",
+      "rarity": "传说",
+      "minRealm": "化神",
+      "minRealmId": 4,
+      "statBonus": {
+        "灵力": 20,
+        "精神": 19
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2,
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_5_weapon_zhen",
+      "name": "灵炼虚枪",
+      "slot": "weapon",
+      "rarity": "珍品",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "力量": 15,
+        "敏捷": 14
+      }
+    },
+    {
+      "id": "eq_5_weapon_xi",
+      "name": "玄炼虚枪",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "力量": 18,
+        "敏捷": 17
+      },
+      "spellLevels": {
+        "spell_body_strike": 1
+      }
+    },
+    {
+      "id": "eq_5_weapon_chuan",
+      "name": "天炼虚枪",
+      "slot": "weapon",
+      "rarity": "传说",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "力量": 22,
+        "敏捷": 21
+      },
+      "spellLevels": {
+        "spell_body_strike": 2
+      }
+    },
+    {
+      "id": "eq_5_belt_zhen",
+      "name": "灵炼虚缠腰",
+      "slot": "belt",
+      "rarity": "珍品",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "耐力": 15,
+        "力量": 14
+      }
+    },
+    {
+      "id": "eq_5_belt_xi",
+      "name": "玄炼虚缠腰",
+      "slot": "belt",
+      "rarity": "稀有",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "耐力": 18,
+        "力量": 17
+      }
+    },
+    {
+      "id": "eq_5_belt_chuan",
+      "name": "天炼虚缠腰",
+      "slot": "belt",
+      "rarity": "传说",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "耐力": 22,
+        "力量": 21
+      }
+    },
+    {
+      "id": "eq_5_clothes_zhen",
+      "name": "灵炼虚衫",
+      "slot": "clothes",
+      "rarity": "珍品",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "耐力": 15,
+        "精神": 14
+      }
+    },
+    {
+      "id": "eq_5_clothes_xi",
+      "name": "玄炼虚衫",
+      "slot": "clothes",
+      "rarity": "稀有",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "耐力": 18,
+        "精神": 17
+      },
+      "spellLevels": {
+        "spell_iron_guard": 1
+      }
+    },
+    {
+      "id": "eq_5_clothes_chuan",
+      "name": "天炼虚衫",
+      "slot": "clothes",
+      "rarity": "传说",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "耐力": 22,
+        "精神": 21
+      }
+    },
+    {
+      "id": "eq_5_pendant_zhen",
+      "name": "灵炼虚环佩",
+      "slot": "pendant",
+      "rarity": "珍品",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "精神": 15,
+        "灵力": 14
+      }
+    },
+    {
+      "id": "eq_5_pendant_xi",
+      "name": "玄炼虚环佩",
+      "slot": "pendant",
+      "rarity": "稀有",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "精神": 18,
+        "灵力": 17
+      }
+    },
+    {
+      "id": "eq_5_pendant_chuan",
+      "name": "天炼虚环佩",
+      "slot": "pendant",
+      "rarity": "传说",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "精神": 22,
+        "灵力": 21
+      },
+      "spellLevels": {
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_5_shoes_zhen",
+      "name": "灵炼虚步云鞋",
+      "slot": "shoes",
+      "rarity": "珍品",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "敏捷": 15,
+        "耐力": 14
+      }
+    },
+    {
+      "id": "eq_5_shoes_xi",
+      "name": "玄炼虚步云鞋",
+      "slot": "shoes",
+      "rarity": "稀有",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "敏捷": 18,
+        "耐力": 17
+      }
+    },
+    {
+      "id": "eq_5_shoes_chuan",
+      "name": "天炼虚步云鞋",
+      "slot": "shoes",
+      "rarity": "传说",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "敏捷": 22,
+        "耐力": 21
+      }
+    },
+    {
+      "id": "eq_5_treasure_zhen",
+      "name": "灵炼虚铃",
+      "slot": "treasure",
+      "rarity": "珍品",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "灵力": 15,
+        "精神": 14
+      }
+    },
+    {
+      "id": "eq_5_treasure_xi",
+      "name": "玄炼虚铃",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "灵力": 18,
+        "精神": 17
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1
+      }
+    },
+    {
+      "id": "eq_5_treasure_chuan",
+      "name": "天炼虚铃",
+      "slot": "treasure",
+      "rarity": "传说",
+      "minRealm": "炼虚",
+      "minRealmId": 5,
+      "statBonus": {
+        "灵力": 22,
+        "精神": 21
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2,
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_6_weapon_xi",
+      "name": "玄合体枪",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "力量": 20,
+        "敏捷": 19
+      },
+      "spellLevels": {
+        "spell_body_strike": 1
+      }
+    },
+    {
+      "id": "eq_6_weapon_chuan",
+      "name": "天合体枪",
+      "slot": "weapon",
+      "rarity": "传说",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "力量": 24,
+        "敏捷": 23
+      },
+      "spellLevels": {
+        "spell_body_strike": 2
+      }
+    },
+    {
+      "id": "eq_6_weapon_xian",
+      "name": "仙合体枪",
+      "slot": "weapon",
+      "rarity": "仙珍",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "力量": 30,
+        "敏捷": 29
+      },
+      "spellLevels": {
+        "spell_body_strike": 2,
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_6_belt_xi",
+      "name": "玄合体缠腰",
+      "slot": "belt",
+      "rarity": "稀有",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "耐力": 20,
+        "力量": 19
+      }
+    },
+    {
+      "id": "eq_6_belt_chuan",
+      "name": "天合体缠腰",
+      "slot": "belt",
+      "rarity": "传说",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "耐力": 24,
+        "力量": 23
+      }
+    },
+    {
+      "id": "eq_6_belt_xian",
+      "name": "仙合体缠腰",
+      "slot": "belt",
+      "rarity": "仙珍",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "耐力": 30,
+        "力量": 29
+      }
+    },
+    {
+      "id": "eq_6_clothes_xi",
+      "name": "玄合体衫",
+      "slot": "clothes",
+      "rarity": "稀有",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "耐力": 20,
+        "精神": 19
+      },
+      "spellLevels": {
+        "spell_iron_guard": 1
+      }
+    },
+    {
+      "id": "eq_6_clothes_chuan",
+      "name": "天合体衫",
+      "slot": "clothes",
+      "rarity": "传说",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "耐力": 24,
+        "精神": 23
+      }
+    },
+    {
+      "id": "eq_6_clothes_xian",
+      "name": "仙合体衫",
+      "slot": "clothes",
+      "rarity": "仙珍",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "耐力": 30,
+        "精神": 29
+      }
+    },
+    {
+      "id": "eq_6_pendant_xi",
+      "name": "玄合体环佩",
+      "slot": "pendant",
+      "rarity": "稀有",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "精神": 20,
+        "灵力": 19
+      }
+    },
+    {
+      "id": "eq_6_pendant_chuan",
+      "name": "天合体环佩",
+      "slot": "pendant",
+      "rarity": "传说",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "精神": 24,
+        "灵力": 23
+      },
+      "spellLevels": {
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_6_pendant_xian",
+      "name": "仙合体环佩",
+      "slot": "pendant",
+      "rarity": "仙珍",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "精神": 30,
+        "灵力": 29
+      }
+    },
+    {
+      "id": "eq_6_shoes_xi",
+      "name": "玄合体步云鞋",
+      "slot": "shoes",
+      "rarity": "稀有",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "敏捷": 20,
+        "耐力": 19
+      }
+    },
+    {
+      "id": "eq_6_shoes_chuan",
+      "name": "天合体步云鞋",
+      "slot": "shoes",
+      "rarity": "传说",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "敏捷": 24,
+        "耐力": 23
+      }
+    },
+    {
+      "id": "eq_6_shoes_xian",
+      "name": "仙合体步云鞋",
+      "slot": "shoes",
+      "rarity": "仙珍",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "敏捷": 30,
+        "耐力": 29
+      }
+    },
+    {
+      "id": "eq_6_treasure_xi",
+      "name": "玄合体铃",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "灵力": 20,
+        "精神": 19
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1
+      }
+    },
+    {
+      "id": "eq_6_treasure_chuan",
+      "name": "天合体铃",
+      "slot": "treasure",
+      "rarity": "传说",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "灵力": 24,
+        "精神": 23
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2,
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_6_treasure_xian",
+      "name": "仙合体铃",
+      "slot": "treasure",
+      "rarity": "仙珍",
+      "minRealm": "合体",
+      "minRealmId": 6,
+      "statBonus": {
+        "灵力": 30,
+        "精神": 29
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 3
+      }
+    },
+    {
+      "id": "eq_7_weapon_xi",
+      "name": "玄大乘枪",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "力量": 22,
+        "敏捷": 21
+      },
+      "spellLevels": {
+        "spell_body_strike": 1
+      }
+    },
+    {
+      "id": "eq_7_weapon_chuan",
+      "name": "天大乘枪",
+      "slot": "weapon",
+      "rarity": "传说",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "力量": 26,
+        "敏捷": 25
+      },
+      "spellLevels": {
+        "spell_body_strike": 2
+      }
+    },
+    {
+      "id": "eq_7_weapon_xian",
+      "name": "仙大乘枪",
+      "slot": "weapon",
+      "rarity": "仙珍",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "力量": 32,
+        "敏捷": 31
+      },
+      "spellLevels": {
+        "spell_body_strike": 2,
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_7_belt_xi",
+      "name": "玄大乘缠腰",
+      "slot": "belt",
+      "rarity": "稀有",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "耐力": 22,
+        "力量": 21
+      }
+    },
+    {
+      "id": "eq_7_belt_chuan",
+      "name": "天大乘缠腰",
+      "slot": "belt",
+      "rarity": "传说",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "耐力": 26,
+        "力量": 25
+      }
+    },
+    {
+      "id": "eq_7_belt_xian",
+      "name": "仙大乘缠腰",
+      "slot": "belt",
+      "rarity": "仙珍",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "耐力": 32,
+        "力量": 31
+      }
+    },
+    {
+      "id": "eq_7_clothes_xi",
+      "name": "玄大乘衫",
+      "slot": "clothes",
+      "rarity": "稀有",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "耐力": 22,
+        "精神": 21
+      },
+      "spellLevels": {
+        "spell_iron_guard": 1
+      }
+    },
+    {
+      "id": "eq_7_clothes_chuan",
+      "name": "天大乘衫",
+      "slot": "clothes",
+      "rarity": "传说",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "耐力": 26,
+        "精神": 25
+      }
+    },
+    {
+      "id": "eq_7_clothes_xian",
+      "name": "仙大乘衫",
+      "slot": "clothes",
+      "rarity": "仙珍",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "耐力": 32,
+        "精神": 31
+      }
+    },
+    {
+      "id": "eq_7_pendant_xi",
+      "name": "玄大乘环佩",
+      "slot": "pendant",
+      "rarity": "稀有",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "精神": 22,
+        "灵力": 21
+      }
+    },
+    {
+      "id": "eq_7_pendant_chuan",
+      "name": "天大乘环佩",
+      "slot": "pendant",
+      "rarity": "传说",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "精神": 26,
+        "灵力": 25
+      },
+      "spellLevels": {
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_7_pendant_xian",
+      "name": "仙大乘环佩",
+      "slot": "pendant",
+      "rarity": "仙珍",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "精神": 32,
+        "灵力": 31
+      }
+    },
+    {
+      "id": "eq_7_shoes_xi",
+      "name": "玄大乘步云鞋",
+      "slot": "shoes",
+      "rarity": "稀有",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "敏捷": 22,
+        "耐力": 21
+      }
+    },
+    {
+      "id": "eq_7_shoes_chuan",
+      "name": "天大乘步云鞋",
+      "slot": "shoes",
+      "rarity": "传说",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "敏捷": 26,
+        "耐力": 25
+      }
+    },
+    {
+      "id": "eq_7_shoes_xian",
+      "name": "仙大乘步云鞋",
+      "slot": "shoes",
+      "rarity": "仙珍",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "敏捷": 32,
+        "耐力": 31
+      }
+    },
+    {
+      "id": "eq_7_treasure_xi",
+      "name": "玄大乘铃",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "灵力": 22,
+        "精神": 21
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1
+      }
+    },
+    {
+      "id": "eq_7_treasure_chuan",
+      "name": "天大乘铃",
+      "slot": "treasure",
+      "rarity": "传说",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "灵力": 26,
+        "精神": 25
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2,
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_7_treasure_xian",
+      "name": "仙大乘铃",
+      "slot": "treasure",
+      "rarity": "仙珍",
+      "minRealm": "大乘",
+      "minRealmId": 7,
+      "statBonus": {
+        "灵力": 32,
+        "精神": 31
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 3
+      }
+    },
+    {
+      "id": "eq_8_weapon_xi",
+      "name": "玄渡劫枪",
+      "slot": "weapon",
+      "rarity": "稀有",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "力量": 24,
+        "敏捷": 23
+      },
+      "spellLevels": {
+        "spell_body_strike": 1
+      }
+    },
+    {
+      "id": "eq_8_weapon_chuan",
+      "name": "天渡劫枪",
+      "slot": "weapon",
+      "rarity": "传说",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "力量": 28,
+        "敏捷": 27
+      },
+      "spellLevels": {
+        "spell_body_strike": 2
+      }
+    },
+    {
+      "id": "eq_8_weapon_xian",
+      "name": "仙渡劫枪",
+      "slot": "weapon",
+      "rarity": "仙珍",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "力量": 34,
+        "敏捷": 33
+      },
+      "spellLevels": {
+        "spell_body_strike": 2,
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_8_belt_xi",
+      "name": "玄渡劫缠腰",
+      "slot": "belt",
+      "rarity": "稀有",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "耐力": 24,
+        "力量": 23
+      }
+    },
+    {
+      "id": "eq_8_belt_chuan",
+      "name": "天渡劫缠腰",
+      "slot": "belt",
+      "rarity": "传说",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "耐力": 28,
+        "力量": 27
+      }
+    },
+    {
+      "id": "eq_8_belt_xian",
+      "name": "仙渡劫缠腰",
+      "slot": "belt",
+      "rarity": "仙珍",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "耐力": 34,
+        "力量": 33
+      }
+    },
+    {
+      "id": "eq_8_clothes_xi",
+      "name": "玄渡劫衫",
+      "slot": "clothes",
+      "rarity": "稀有",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "耐力": 24,
+        "精神": 23
+      },
+      "spellLevels": {
+        "spell_iron_guard": 1
+      }
+    },
+    {
+      "id": "eq_8_clothes_chuan",
+      "name": "天渡劫衫",
+      "slot": "clothes",
+      "rarity": "传说",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "耐力": 28,
+        "精神": 27
+      }
+    },
+    {
+      "id": "eq_8_clothes_xian",
+      "name": "仙渡劫衫",
+      "slot": "clothes",
+      "rarity": "仙珍",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "耐力": 34,
+        "精神": 33
+      }
+    },
+    {
+      "id": "eq_8_pendant_xi",
+      "name": "玄渡劫环佩",
+      "slot": "pendant",
+      "rarity": "稀有",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "精神": 24,
+        "灵力": 23
+      }
+    },
+    {
+      "id": "eq_8_pendant_chuan",
+      "name": "天渡劫环佩",
+      "slot": "pendant",
+      "rarity": "传说",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "精神": 28,
+        "灵力": 27
+      },
+      "spellLevels": {
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_8_pendant_xian",
+      "name": "仙渡劫环佩",
+      "slot": "pendant",
+      "rarity": "仙珍",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "精神": 34,
+        "灵力": 33
+      }
+    },
+    {
+      "id": "eq_8_shoes_xi",
+      "name": "玄渡劫步云鞋",
+      "slot": "shoes",
+      "rarity": "稀有",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "敏捷": 24,
+        "耐力": 23
+      }
+    },
+    {
+      "id": "eq_8_shoes_chuan",
+      "name": "天渡劫步云鞋",
+      "slot": "shoes",
+      "rarity": "传说",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "敏捷": 28,
+        "耐力": 27
+      }
+    },
+    {
+      "id": "eq_8_shoes_xian",
+      "name": "仙渡劫步云鞋",
+      "slot": "shoes",
+      "rarity": "仙珍",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "敏捷": 34,
+        "耐力": 33
+      }
+    },
+    {
+      "id": "eq_8_treasure_xi",
+      "name": "玄渡劫铃",
+      "slot": "treasure",
+      "rarity": "稀有",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "灵力": 24,
+        "精神": 23
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 1
+      }
+    },
+    {
+      "id": "eq_8_treasure_chuan",
+      "name": "天渡劫铃",
+      "slot": "treasure",
+      "rarity": "传说",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "灵力": 28,
+        "精神": 27
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 2,
+        "spell_soul_lance": 1
+      }
+    },
+    {
+      "id": "eq_8_treasure_xian",
+      "name": "仙渡劫铃",
+      "slot": "treasure",
+      "rarity": "仙珍",
+      "minRealm": "渡劫",
+      "minRealmId": 8,
+      "statBonus": {
+        "灵力": 34,
+        "精神": 33
+      },
+      "spellLevels": {
+        "spell_mana_bolt": 3
+      }
+    }
+  ],
+  "dropPools": {
+    "realmOrder": [
+      "练气",
+      "筑基",
+      "金丹",
+      "元婴",
+      "化神",
+      "炼虚",
+      "合体",
+      "大乘",
+      "渡劫"
+    ],
+    "byRealmId": {
+      "0": [
+        "eq_0_weapon_ping",
+        "eq_0_weapon_zhen",
+        "eq_0_belt_ping",
+        "eq_0_belt_zhen",
+        "eq_0_clothes_ping",
+        "eq_0_clothes_zhen",
+        "eq_0_pendant_ping",
+        "eq_0_pendant_zhen",
+        "eq_0_shoes_ping",
+        "eq_0_shoes_zhen",
+        "eq_0_treasure_ping",
+        "eq_0_treasure_zhen"
+      ],
+      "1": [
+        "eq_1_weapon_ping",
+        "eq_1_weapon_zhen",
+        "eq_1_weapon_xi",
+        "eq_1_belt_ping",
+        "eq_1_belt_zhen",
+        "eq_1_belt_xi",
+        "eq_1_clothes_ping",
+        "eq_1_clothes_zhen",
+        "eq_1_clothes_xi",
+        "eq_1_pendant_ping",
+        "eq_1_pendant_zhen",
+        "eq_1_pendant_xi",
+        "eq_1_shoes_ping",
+        "eq_1_shoes_zhen",
+        "eq_1_shoes_xi",
+        "eq_1_treasure_ping",
+        "eq_1_treasure_zhen",
+        "eq_1_treasure_xi"
+      ],
+      "2": [
+        "eq_2_weapon_ping",
+        "eq_2_weapon_zhen",
+        "eq_2_weapon_xi",
+        "eq_2_belt_ping",
+        "eq_2_belt_zhen",
+        "eq_2_belt_xi",
+        "eq_2_clothes_ping",
+        "eq_2_clothes_zhen",
+        "eq_2_clothes_xi",
+        "eq_2_pendant_ping",
+        "eq_2_pendant_zhen",
+        "eq_2_pendant_xi",
+        "eq_2_shoes_ping",
+        "eq_2_shoes_zhen",
+        "eq_2_shoes_xi",
+        "eq_2_treasure_ping",
+        "eq_2_treasure_zhen",
+        "eq_2_treasure_xi"
+      ],
+      "3": [
+        "eq_3_weapon_zhen",
+        "eq_3_weapon_xi",
+        "eq_3_weapon_chuan",
+        "eq_3_belt_zhen",
+        "eq_3_belt_xi",
+        "eq_3_belt_chuan",
+        "eq_3_clothes_zhen",
+        "eq_3_clothes_xi",
+        "eq_3_clothes_chuan",
+        "eq_3_pendant_zhen",
+        "eq_3_pendant_xi",
+        "eq_3_pendant_chuan",
+        "eq_3_shoes_zhen",
+        "eq_3_shoes_xi",
+        "eq_3_shoes_chuan",
+        "eq_3_treasure_zhen",
+        "eq_3_treasure_xi",
+        "eq_3_treasure_chuan"
+      ],
+      "4": [
+        "eq_4_weapon_zhen",
+        "eq_4_weapon_xi",
+        "eq_4_weapon_chuan",
+        "eq_4_belt_zhen",
+        "eq_4_belt_xi",
+        "eq_4_belt_chuan",
+        "eq_4_clothes_zhen",
+        "eq_4_clothes_xi",
+        "eq_4_clothes_chuan",
+        "eq_4_pendant_zhen",
+        "eq_4_pendant_xi",
+        "eq_4_pendant_chuan",
+        "eq_4_shoes_zhen",
+        "eq_4_shoes_xi",
+        "eq_4_shoes_chuan",
+        "eq_4_treasure_zhen",
+        "eq_4_treasure_xi",
+        "eq_4_treasure_chuan"
+      ],
+      "5": [
+        "eq_5_weapon_zhen",
+        "eq_5_weapon_xi",
+        "eq_5_weapon_chuan",
+        "eq_5_belt_zhen",
+        "eq_5_belt_xi",
+        "eq_5_belt_chuan",
+        "eq_5_clothes_zhen",
+        "eq_5_clothes_xi",
+        "eq_5_clothes_chuan",
+        "eq_5_pendant_zhen",
+        "eq_5_pendant_xi",
+        "eq_5_pendant_chuan",
+        "eq_5_shoes_zhen",
+        "eq_5_shoes_xi",
+        "eq_5_shoes_chuan",
+        "eq_5_treasure_zhen",
+        "eq_5_treasure_xi",
+        "eq_5_treasure_chuan"
+      ],
+      "6": [
+        "eq_6_weapon_xi",
+        "eq_6_weapon_chuan",
+        "eq_6_weapon_xian",
+        "eq_6_belt_xi",
+        "eq_6_belt_chuan",
+        "eq_6_belt_xian",
+        "eq_6_clothes_xi",
+        "eq_6_clothes_chuan",
+        "eq_6_clothes_xian",
+        "eq_6_pendant_xi",
+        "eq_6_pendant_chuan",
+        "eq_6_pendant_xian",
+        "eq_6_shoes_xi",
+        "eq_6_shoes_chuan",
+        "eq_6_shoes_xian",
+        "eq_6_treasure_xi",
+        "eq_6_treasure_chuan",
+        "eq_6_treasure_xian"
+      ],
+      "7": [
+        "eq_7_weapon_xi",
+        "eq_7_weapon_chuan",
+        "eq_7_weapon_xian",
+        "eq_7_belt_xi",
+        "eq_7_belt_chuan",
+        "eq_7_belt_xian",
+        "eq_7_clothes_xi",
+        "eq_7_clothes_chuan",
+        "eq_7_clothes_xian",
+        "eq_7_pendant_xi",
+        "eq_7_pendant_chuan",
+        "eq_7_pendant_xian",
+        "eq_7_shoes_xi",
+        "eq_7_shoes_chuan",
+        "eq_7_shoes_xian",
+        "eq_7_treasure_xi",
+        "eq_7_treasure_chuan",
+        "eq_7_treasure_xian"
+      ],
+      "8": [
+        "eq_8_weapon_xi",
+        "eq_8_weapon_chuan",
+        "eq_8_weapon_xian",
+        "eq_8_belt_xi",
+        "eq_8_belt_chuan",
+        "eq_8_belt_xian",
+        "eq_8_clothes_xi",
+        "eq_8_clothes_chuan",
+        "eq_8_clothes_xian",
+        "eq_8_pendant_xi",
+        "eq_8_pendant_chuan",
+        "eq_8_pendant_xian",
+        "eq_8_shoes_xi",
+        "eq_8_shoes_chuan",
+        "eq_8_shoes_xian",
+        "eq_8_treasure_xi",
+        "eq_8_treasure_chuan",
+        "eq_8_treasure_xian"
+      ]
+    }
+  },
+  "dropDefaults": {
+    "secretRealmEncounterWeight": 0.035,
+    "secretRealmMaxRarityByRealm": {
+      "练气": "珍品",
+      "筑基": "稀有",
+      "金丹": "传说",
+      "元婴": "传说",
+      "化神": "仙珍",
+      "炼虚": "仙珍",
+      "合体": "仙珍",
+      "大乘": "仙珍",
+      "渡劫": "仙珍"
+    },
+    "marketStallEquipmentWeight": 0.06,
+    "sectTaskChance": 0.14,
+    "sectTaskMaxRarity": "稀有"
+  },
+  "legacySlotMap": {
+    "armor": "clothes",
+    "helm": "pendant",
+    "boots": "shoes",
+    "accessory": "pendant"
+  },
+  "templateAliases": {
+    "eq_thunder_crown": "eq_thunder_pendant",
+    "eq_guard_bracelet": "eq_guard_belt"
+  },
+  "shop": [],
+  "acquireNote": "秘境奇遇、神秘地摊、宗门任务与捐献有概率获得；品级与境界需求见装备详情；洞府装备阁仅穿戴"
+}

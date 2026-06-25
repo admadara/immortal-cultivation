@@ -1,0 +1,214 @@
+:root {
+  /* 热点在剑尖/焰首（左上）；URL 由 main.js 按 BASE_URL 注入（兼容 Electron） */
+  --cursor-xiuxian: auto;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  min-height: 100dvh;
+}
+
+body {
+  background: #0f0f1a;
+  color: #e8e8e8;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  cursor: var(--cursor-xiuxian);
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+}
+
+/* 禁止双击/拖拽时选中界面文字与图标（输入框除外） */
+#app,
+#app *:not(input):not(textarea):not([contenteditable='true']) {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+input,
+textarea,
+[contenteditable='true'] {
+  user-select: text;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+}
+
+img,
+.item-slot,
+.hotspot,
+.equip-btn,
+.nav-btn,
+button {
+  -webkit-user-drag: none;
+}
+
+a,
+button,
+[role='button'],
+label[for],
+select,
+summary,
+.hotspot,
+.pick-trigger,
+.market-slot,
+.equip-btn,
+.cell-buy,
+.nav-btn,
+.item-slot,
+[role='menuitem'] {
+  cursor: var(--cursor-xiuxian);
+}
+
+button:disabled,
+[disabled],
+.hotspot.disabled {
+  cursor: not-allowed;
+}
+
+input,
+textarea {
+  cursor: var(--cursor-xiuxian);
+}
+
+/* 覆盖各页面 scoped 中的 cursor:pointer */
+html body *:not(:disabled):not([disabled]) {
+  cursor: var(--cursor-xiuxian) !important;
+}
+
+html body button:disabled,
+html body [disabled],
+html body .disabled {
+  cursor: not-allowed !important;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  text-align: left;
+}
+
+/* 各路由页根容器：铺满 main 区域 */
+.page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/**
+ * 场景式大背景页（洞府 / 百宝阁 / 秘境 / 宗门 / 交易会）
+ * 配合 App.vue .main--scene 去掉 main 内边距，避免左右露出 body 底色
+ */
+.page-scene {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding-top: 3.25rem;
+  box-sizing: border-box;
+}
+
+.page-scene .scene-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.page-scene .scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  /* 略放大，避免 cover 亚像素裁切露出底边 */
+  transform: scale(1.03);
+  transform-origin: center center;
+}
+
+.page-scene .scene-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.page-scene .hotspot-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.page h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #e8e8e8;
+}
+
+.page h3 {
+  color: #c9a227;
+}
+
+/* 修仙主题滚动条 */
+.xiuxian-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(201, 162, 39, 0.55) rgba(15, 20, 36, 0.85);
+}
+
+.xiuxian-scroll::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+.xiuxian-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 20, 36, 0.75);
+  border-radius: 9px;
+  margin: 2px 0;
+}
+
+.xiuxian-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    rgba(201, 162, 39, 0.75) 0%,
+    rgba(127, 219, 202, 0.45) 100%
+  );
+  border-radius: 9px;
+  border: 2px solid rgba(15, 20, 36, 0.6);
+}
+
+.xiuxian-scroll::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    rgba(232, 200, 74, 0.9) 0%,
+    rgba(127, 219, 202, 0.65) 100%
+  );
+}
+
+.xiuxian-scroll::-webkit-scrollbar-corner {
+  background: transparent;
+}

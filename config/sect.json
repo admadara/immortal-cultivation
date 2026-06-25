@@ -1,0 +1,378 @@
+{
+  "note": "拜师后不可改派；member.sectId 终身绑定",
+  "combatMaxEnemyLayerOverPlayer": 2,
+  "combatMaxEnemyLayerNote": "宗门战斗任务敌人层数不超过玩家层数+该值",
+  "sects": [
+    {
+      "id": "sect_guiwang",
+      "name": "鬼王宗",
+      "school": "body",
+      "trait": "体修 · 血煞炼体，高攻高盾",
+      "desc": "以血煞淬体，拳锋破山。擅炼体伤害、护体罡气与战意叠力，适合正面碾压。",
+      "backgroundKey": "guiwang",
+      "backgroundPosition": "center 40%",
+      "joinCost": { "spiritStone": 0 },
+      "joinStarterSpells": ["spell_body_strike", "spell_guiwang_blood_guard"],
+      "joinEquipment": "eq_iron_sword",
+      "donateTiers": [
+        { "spiritStone": 100, "contrib": 12, "rewards": [{ "templateId": "herb_012", "qty": 2 }] },
+        {
+          "spiritStone": 500,
+          "contrib": 65,
+          "rewards": [{ "templateId": "egg_004", "qty": 1 }, { "templateId": "herb_020", "qty": 1 }]
+        },
+        {
+          "spiritStone": 2000,
+          "contrib": 300,
+          "rewards": [{ "templateId": "egg_003", "qty": 1 }, { "templateId": "eq_iron_sword", "qty": 1 }]
+        }
+      ],
+      "tasks": [
+        {
+          "id": "gw_task_blood_herb",
+          "name": "上缴血纹草",
+          "desc": "炼体堂需血纹草淬体，请上交三株",
+          "type": "submit_item",
+          "templateId": "herb_012",
+          "qty": 3,
+          "rewards": { "contrib": 18, "spiritStone": 90 }
+        },
+        {
+          "id": "gw_task_enforcer",
+          "name": "镇压狂徒",
+          "desc": "宗门外门狂徒走火入魔，需将其击败",
+          "type": "combat",
+          "encounterId": "gw_berserker",
+          "mustWin": true,
+          "rewards": { "contrib": 85, "spiritStone": 320 }
+        },
+        {
+          "id": "gw_task_patrol",
+          "name": "血路巡狩",
+          "desc": "清理山门外的野狼妖",
+          "type": "combat",
+          "encounterId": "wild_wolf",
+          "enemyCount": 2,
+          "mustWin": true,
+          "rewards": { "contrib": 28, "spiritStone": 130 }
+        }
+      ]
+    },
+    {
+      "id": "sect_qingyun",
+      "name": "青云宗",
+      "school": "arcane",
+      "trait": "法修 · 咒法精纯，灵识凌厉",
+      "desc": "青云直上，咒法为宗。擅离火咒、神识刺等术，灵力与精神双修。",
+      "backgroundKey": "qingyun",
+      "backgroundPosition": "center 42%",
+      "joinCost": { "spiritStone": 0 },
+      "joinStarterSpells": ["spell_mana_bolt", "spell_soul_lance"],
+      "joinEquipment": "eq_jade_robe",
+      "donateTiers": [
+        { "spiritStone": 100, "contrib": 10, "rewards": [{ "templateId": "herb_001", "qty": 2 }] },
+        {
+          "spiritStone": 500,
+          "contrib": 60,
+          "rewards": [{ "templateId": "egg_001", "qty": 1 }, { "templateId": "eq_jade_robe", "qty": 1 }]
+        },
+        {
+          "spiritStone": 2000,
+          "contrib": 280,
+          "rewards": [{ "templateId": "egg_002", "qty": 1 }, { "templateId": "seed_020", "qty": 1 }]
+        }
+      ],
+      "tasks": [
+        {
+          "id": "task_herb_submit",
+          "name": "上交药草",
+          "desc": "为宗门丹阁筹备金针草",
+          "type": "submit_item",
+          "templateId": "herb_001",
+          "qty": 3,
+          "rewards": { "contrib": 15, "spiritStone": 80 }
+        },
+        {
+          "id": "task_traitor",
+          "name": "捉拿叛徒",
+          "desc": "叛徒逃至山道，需将其击败押回",
+          "type": "combat",
+          "encounterId": "sect_traitor",
+          "mustWin": true,
+          "rewards": { "contrib": 80, "spiritStone": 300 }
+        },
+        {
+          "id": "task_patrol",
+          "name": "巡山除妖",
+          "desc": "清理宗门后山的野狼妖",
+          "type": "combat",
+          "encounterId": "wild_wolf",
+          "enemyCount": 2,
+          "mustWin": true,
+          "rewards": { "contrib": 25, "spiritStone": 120 }
+        }
+      ]
+    },
+    {
+      "id": "sect_chanxin",
+      "name": "禅心寺",
+      "school": "support",
+      "trait": "辅助 · 慈悲护佑，战内疗伤",
+      "desc": "禅心不动，普渡众生。擅战内疗伤、护体与五维加持，持久作战。",
+      "backgroundKey": "chanxin",
+      "backgroundPosition": "center 38%",
+      "joinCost": { "spiritStone": 0 },
+      "joinStarterSpells": ["spell_body_strike", "spell_chanxin_mercy"],
+      "joinEquipment": "eq_jade_robe",
+      "donateTiers": [
+        { "spiritStone": 100, "contrib": 10, "rewards": [{ "templateId": "herb_003", "qty": 2 }] },
+        {
+          "spiritStone": 500,
+          "contrib": 55,
+          "rewards": [{ "templateId": "egg_001", "qty": 1 }, { "templateId": "herb_010", "qty": 2 }]
+        },
+        {
+          "spiritStone": 2000,
+          "contrib": 260,
+          "rewards": [{ "templateId": "egg_002", "qty": 1 }, { "templateId": "seed_020", "qty": 1 }]
+        }
+      ],
+      "tasks": [
+        {
+          "id": "cx_task_alms_herb",
+          "name": "布施灵草",
+          "desc": "寺前药园需寒玉菇三株",
+          "type": "submit_item",
+          "templateId": "herb_003",
+          "qty": 3,
+          "rewards": { "contrib": 16, "spiritStone": 85 }
+        },
+        {
+          "id": "cx_task_ghost",
+          "name": "超度怨灵",
+          "desc": "后山怨灵作祟，需以咒法安抚",
+          "type": "combat",
+          "encounterId": "cx_wandering_spirit",
+          "mustWin": true,
+          "rewards": { "contrib": 70, "spiritStone": 280 }
+        },
+        {
+          "id": "cx_task_patrol",
+          "name": "护寺巡行",
+          "desc": "驱逐骚扰香客的野狼妖",
+          "type": "combat",
+          "encounterId": "wild_wolf",
+          "enemyCount": 1,
+          "mustWin": true,
+          "rewards": { "contrib": 22, "spiritStone": 110 }
+        }
+      ]
+    }
+  ],
+  "dailyTasks": {
+    "refreshHour": 12,
+    "timezone": "Asia/Shanghai",
+    "count": 10,
+    "pool": [
+      {
+        "name": "筹备金针草",
+        "desc": "丹阁急需金针草五株，上交可得丰厚酬劳",
+        "type": "submit_item",
+        "templateId": "herb_001",
+        "qty": 5,
+        "rewards": { "contrib": 48, "exp": 160, "spiritStone": 180 }
+      },
+      {
+        "name": "上缴血纹草",
+        "desc": "炼体堂需血纹草四株",
+        "type": "submit_item",
+        "templateId": "herb_012",
+        "qty": 4,
+        "rewards": { "contrib": 52, "exp": 175, "spiritStone": 200 }
+      },
+      {
+        "name": "布施寒玉菇",
+        "desc": "寺前药园需寒玉菇五株",
+        "type": "submit_item",
+        "templateId": "herb_003",
+        "qty": 5,
+        "rewards": { "contrib": 50, "exp": 168, "spiritStone": 190 }
+      },
+      {
+        "name": "采集赤焰花",
+        "desc": "上交赤焰花三株供炼器",
+        "type": "submit_item",
+        "templateId": "herb_020",
+        "qty": 3,
+        "rewards": { "contrib": 62, "exp": 220, "spiritStone": 260 }
+      },
+      {
+        "name": "巡山除狼",
+        "desc": "清理山门野狼妖两只",
+        "type": "combat",
+        "encounterId": "wild_wolf",
+        "enemyCount": 2,
+        "mustWin": true,
+        "rewards": { "contrib": 72, "exp": 240, "spiritStone": 220 }
+      },
+      {
+        "name": "林魅驱离",
+        "desc": "后山林魅作祟，需击退",
+        "type": "combat",
+        "encounterId": "forest_spirit",
+        "enemyCount": 1,
+        "mustWin": true,
+        "rewards": { "contrib": 88, "exp": 310, "spiritStone": 280 }
+      },
+      {
+        "name": "火蜥讨伐",
+        "desc": "地火洞火蜥伤人，务必击败",
+        "type": "combat",
+        "encounterId": "fire_salamander",
+        "enemyCount": 1,
+        "mustWin": true,
+        "rewards": { "contrib": 95, "exp": 340, "spiritStone": 300 }
+      },
+      {
+        "name": "缉拿山匪",
+        "desc": "散修山匪劫掠商队",
+        "type": "combat",
+        "encounterId": "bandit_cultivator",
+        "enemyCount": 1,
+        "mustWin": true,
+        "rewards": { "contrib": 78, "exp": 265, "spiritStone": 250 }
+      },
+      {
+        "name": "镇压狂徒",
+        "desc": "外门狂徒走火入魔",
+        "type": "combat",
+        "encounterId": "gw_berserker",
+        "mustWin": true,
+        "rewards": { "contrib": 120, "exp": 420, "spiritStone": 380 }
+      },
+      {
+        "name": "捉拿叛徒",
+        "desc": "叛徒逃至山道，需击败押回",
+        "type": "combat",
+        "encounterId": "sect_traitor",
+        "mustWin": true,
+        "rewards": { "contrib": 115, "exp": 400, "spiritStone": 360 }
+      },
+      {
+        "name": "超度怨灵",
+        "desc": "后山怨灵需以咒法安抚",
+        "type": "combat",
+        "encounterId": "cx_wandering_spirit",
+        "mustWin": true,
+        "rewards": { "contrib": 105, "exp": 380, "spiritStone": 340 }
+      },
+      {
+        "name": "破岩傀儡",
+        "desc": "矿洞石傀失控，需拆解",
+        "type": "combat",
+        "encounterId": "rock_golem",
+        "enemyCount": 1,
+        "mustWin": true,
+        "rewards": { "contrib": 98, "exp": 355, "spiritStone": 320 }
+      },
+      {
+        "name": "雷蝠清剿",
+        "desc": "雷云洞蝠群袭扰",
+        "type": "combat",
+        "encounterId": "thunder_bat",
+        "enemyCount": 2,
+        "mustWin": true,
+        "rewards": { "contrib": 85, "exp": 295, "spiritStone": 270 }
+      },
+      {
+        "name": "金蛇试炼",
+        "desc": "长老命你击败金蛇以证修为",
+        "type": "combat",
+        "encounterId": "golden_serpent",
+        "mustWin": true,
+        "rewards": { "contrib": 135, "exp": 480, "spiritStone": 420 }
+      },
+      {
+        "name": "虚影除魔",
+        "desc": "古墟虚影游荡，需斩灭",
+        "type": "combat",
+        "encounterId": "void_wraith",
+        "mustWin": true,
+        "rewards": { "contrib": 128, "exp": 450, "spiritStone": 400 }
+      },
+      {
+        "name": "霜魄净坛",
+        "desc": "寒潭霜魄扰动灵脉",
+        "type": "combat",
+        "encounterId": "frost_wisp",
+        "mustWin": true,
+        "rewards": { "contrib": 110, "exp": 390, "spiritStone": 350 }
+      },
+      {
+        "name": "沙蝎剿灭",
+        "desc": "荒漠沙蝎袭击驿道",
+        "type": "combat",
+        "encounterId": "sand_scorpion",
+        "enemyCount": 2,
+        "mustWin": true,
+        "rewards": { "contrib": 92, "exp": 325, "spiritStone": 290 }
+      },
+      {
+        "name": "深渊游魂",
+        "desc": "深渊残魂需超度或击败",
+        "type": "combat",
+        "encounterId": "abyss_ghost_cultivator",
+        "mustWin": true,
+        "rewards": { "contrib": 145, "exp": 520, "spiritStone": 460 }
+      },
+      {
+        "name": "守丹石傀",
+        "desc": "废丹房石傀挡路",
+        "type": "combat",
+        "encounterId": "ruins_pill_guardian",
+        "mustWin": true,
+        "rewards": { "contrib": 140, "exp": 500, "spiritStone": 440 }
+      },
+      {
+        "name": "莲魔封印",
+        "desc": "混沌莲魔破封，宗门急令讨伐",
+        "type": "combat",
+        "encounterId": "chaos_lotus_demon",
+        "mustWin": true,
+        "rewards": { "contrib": 180, "exp": 680, "spiritStone": 580 }
+      },
+      {
+        "name": "驱逐苔蟾",
+        "desc": "药田附近碧苔蟾作祟",
+        "type": "combat",
+        "encounterId": "moss_toad",
+        "mustWin": true,
+        "rewards": { "contrib": 55, "exp": 190, "spiritStone": 210 }
+      },
+      {
+        "name": "猎杀炎纹虎",
+        "desc": "山道炎纹虎伤人，需讨伐",
+        "type": "combat",
+        "encounterId": "ember_tiger",
+        "mustWin": true,
+        "rewards": { "contrib": 100, "exp": 360, "spiritStone": 320 }
+      },
+      {
+        "name": "熔岩魔傀",
+        "desc": "地火洞窟魔傀失控",
+        "type": "combat",
+        "encounterId": "lava_golem",
+        "mustWin": true,
+        "rewards": { "contrib": 130, "exp": 470, "spiritStone": 420 }
+      },
+      {
+        "name": "虚空鸦清剿",
+        "desc": "高阶虚空鸦袭扰灵舟",
+        "type": "combat",
+        "encounterId": "void_crow",
+        "mustWin": true,
+        "rewards": { "contrib": 155, "exp": 560, "spiritStone": 500 }
+      }
+    ]
+  }
+}

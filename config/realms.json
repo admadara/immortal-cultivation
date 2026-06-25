@@ -1,0 +1,14 @@
+{
+  "realms": [
+    { "id": 0, "name": "练气", "layers": 10, "expPerLayerBase": 100, "layerMultiplier": 1 },
+    { "id": 1, "name": "筑基", "layers": 10, "expPerLayerBase": 1000, "layerMultiplier": 10 },
+    { "id": 2, "name": "金丹", "layers": 10, "expPerLayerBase": 10000, "layerMultiplier": 10 },
+    { "id": 3, "name": "元婴", "layers": 10, "expPerLayerBase": 100000, "layerMultiplier": 10 },
+    { "id": 4, "name": "化神", "layers": 10, "expPerLayerBase": 1000000, "layerMultiplier": 10 },
+    { "id": 5, "name": "炼虚", "layers": 10, "expPerLayerBase": 10000000, "layerMultiplier": 10 },
+    { "id": 6, "name": "合体", "layers": 10, "expPerLayerBase": 100000000, "layerMultiplier": 10 },
+    { "id": 7, "name": "大乘", "layers": 10, "expPerLayerBase": 1000000000, "layerMultiplier": 10 },
+    { "id": 8, "name": "渡劫", "layers": 10, "expPerLayerBase": 10000000000, "layerMultiplier": 10 }
+  ],
+  "expFormula": "expPerLayer = expPerLayerBase * layerMultiplier^(realmId); 例：练气1层需100，练气10层需1000"
+}

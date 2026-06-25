@@ -1,0 +1,609 @@
+{
+  "maxPartySize": 5,
+  "maxEnemies": 10,
+  "formationCols": 5,
+  "enemyFormationRows": 2,
+  "partyFormationRows": 2,
+  "roundTimeoutSec": 120,
+  "encounters": {
+    "wild_wolf": {
+      "name": "野狼妖",
+      "portrait": "狼",
+      "realmId": 0,
+      "realmLayer": 3,
+      "statWeights": { "力量": 2, "敏捷": 1.5, "耐力": 1 },
+      "skills": ["pet_wolf_rend", "spell_monster_wild_rush", "spell_body_strike"],
+      "trait": "撕咬：敏捷扑击，低血目标更易重创",
+      "captureSpeciesId": null,
+      "minRealm": "练气",
+      "drops": {
+        "spiritStones": [4, 12],
+        "materials": [
+          { "templateId": "mat_wolf_fang", "name": "狼妖牙", "rarity": "平凡", "chance": 0.55 },
+          { "templateId": "mat_beast_hide", "name": "妖兽皮", "rarity": "平凡", "chance": 0.35 },
+          { "templateId": "egg_004", "kind": "egg", "chance": 0.06 },
+          { "templateId": "eq_wolf_fang_blade", "kind": "equipment", "chance": 0.05, "name": "狼牙短刃", "rarity": "平凡" }
+        ]
+      }
+    },
+    "forest_spirit": {
+      "name": "林魅",
+      "portrait": "魅",
+      "realmId": 0,
+      "realmLayer": 5,
+      "statWeights": { "敏捷": 2, "灵力": 1.8, "精神": 1 },
+      "skills": ["pet_fox_mist_bolt", "spell_monster_mist_step", "spell_wind_step"],
+      "trait": "迷踪：咒击命中高，身法飘忽",
+      "captureSpeciesId": "pet_fox",
+      "minRealm": "练气",
+      "drops": {
+        "spiritStones": [6, 16],
+        "materials": [
+          { "templateId": "mat_spirit_moss", "name": "灵苔", "rarity": "平凡", "chance": 0.5 },
+          { "templateId": "egg_001", "kind": "egg", "chance": 0.1 }
+        ]
+      }
+    },
+    "fire_salamander": {
+      "name": "火蜥",
+      "portrait": "蜥",
+      "realmId": 0,
+      "realmLayer": 8,
+      "statWeights": { "力量": 1.5, "灵力": 2, "耐力": 1 },
+      "skills": ["pet_flame_breath", "spell_monster_flame_burst", "spell_mana_bolt"],
+      "trait": "灼脉：火系咒法连发，爆发高",
+      "captureSpeciesId": "pet_flame_beast",
+      "minRealm": "练气",
+      "drops": {
+        "spiritStones": [10, 22],
+        "materials": [
+          { "templateId": "mat_salamander_scale", "name": "火蜥鳞", "rarity": "珍品", "chance": 0.45 },
+          { "templateId": "egg_003", "kind": "egg", "chance": 0.12 }
+        ]
+      }
+    },
+    "bandit_cultivator": {
+      "name": "散修劫匪",
+      "portrait": "匪",
+      "realmId": 0,
+      "realmLayer": 6,
+      "statWeights": { "力量": 1.8, "敏捷": 1.6, "耐力": 1 },
+      "skills": ["spell_body_strike", "spell_wind_step", "spell_monster_wild_rush"],
+      "trait": "劫掠：身法与蛮力兼备，善追击",
+      "captureSpeciesId": null,
+      "minRealm": "练气",
+      "drops": {
+        "spiritStones": [8, 20],
+        "materials": [
+          { "templateId": "mat_iron_shard", "name": "断铁片", "rarity": "平凡", "chance": 0.4 }
+        ]
+      }
+    },
+    "rock_golem": {
+      "name": "石甲兽",
+      "portrait": "石",
+      "realmId": 1,
+      "realmLayer": 1,
+      "statWeights": { "耐力": 3, "力量": 1.2 },
+      "skills": ["spell_monster_rock_slam", "spell_iron_guard", "spell_monster_iron_hide"],
+      "trait": "岩甲：高耐力，护体后反震岩劲",
+      "captureSpeciesId": "pet_turtle",
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [15, 35],
+        "materials": [
+          { "templateId": "mat_golem_core", "name": "石兽核", "rarity": "珍品", "chance": 0.35 },
+          { "templateId": "egg_002", "kind": "egg", "chance": 0.08 }
+        ]
+      }
+    },
+    "thunder_bat": {
+      "name": "雷翼蝠",
+      "portrait": "蝠",
+      "realmId": 1,
+      "realmLayer": 3,
+      "statWeights": { "敏捷": 2.5, "灵力": 1.5 },
+      "skills": ["spell_monster_thunder_strike", "spell_mana_bolt", "spell_wind_step"],
+      "trait": "雷鸣：雷咒与疾风步交替压制",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [12, 28],
+        "materials": [
+          { "templateId": "mat_thunder_membrane", "name": "雷膜", "rarity": "珍品", "chance": 0.42 }
+        ]
+      }
+    },
+    "gw_berserker": {
+      "name": "走火狂徒",
+      "portrait": "狂",
+      "realmId": 1,
+      "realmLayer": 4,
+      "statWeights": { "力量": 2.2, "耐力": 1.5 },
+      "skills": ["spell_guiwang_rampage", "spell_monster_blood_frenzy", "spell_combat_war_cry"],
+      "trait": "血煞：狂化后拳劲暴涨",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [18, 40],
+        "materials": [
+          { "templateId": "herb_012", "name": "血纹草", "rarity": "普通", "chance": 0.5 }
+        ]
+      }
+    },
+    "cx_wandering_spirit": {
+      "name": "游荡怨灵",
+      "portrait": "灵",
+      "realmId": 1,
+      "realmLayer": 4,
+      "statWeights": { "精神": 2, "灵力": 1.8 },
+      "skills": ["spell_monster_spirit_wail", "spell_monster_soul_drain", "spell_soul_lance"],
+      "trait": "阴煞：怨啸破神，摄魂爪紧随",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [16, 38],
+        "materials": [
+          { "templateId": "herb_003", "name": "寒玉菇", "rarity": "普通", "chance": 0.45 }
+        ]
+      }
+    },
+    "sect_traitor": {
+      "name": "叛逃弟子",
+      "portrait": "修",
+      "realmId": 1,
+      "realmLayer": 5,
+      "statWeights": { "力量": 1.2, "灵力": 1.5, "精神": 1.2 },
+      "skills": ["spell_body_strike", "spell_mana_bolt", "spell_soul_lance", "spell_wind_step"],
+      "trait": "剑咒双修：四式轮转",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [20, 45],
+        "materials": [
+          { "templateId": "mat_sect_token", "name": "宗门残令", "rarity": "稀有", "chance": 0.25 }
+        ]
+      }
+    },
+    "golden_serpent": {
+      "name": "金鳞蛇",
+      "portrait": "蛇",
+      "realmId": 2,
+      "realmLayer": 3,
+      "statWeights": { "敏捷": 2, "灵力": 2 },
+      "skills": ["pet_serpent_venom", "spell_monster_poison_fang", "spell_soul_lance"],
+      "trait": "毒牙：毒咒连刺，灵力侵蚀",
+      "captureSpeciesId": "pet_serpent",
+      "minRealm": "金丹",
+      "drops": {
+        "spiritStones": [25, 55],
+        "materials": [
+          { "templateId": "mat_serpent_gall", "name": "蛇胆", "rarity": "稀有", "chance": 0.4 },
+          { "templateId": "egg_005", "kind": "egg", "chance": 0.09 }
+        ]
+      }
+    },
+    "void_wraith": {
+      "name": "虚影妖",
+      "portrait": "影",
+      "realmId": 2,
+      "realmLayer": 6,
+      "statWeights": { "灵力": 2.5, "精神": 2 },
+      "skills": ["spell_monster_soul_drain", "spell_soul_lance", "spell_monster_spirit_wail"],
+      "trait": "噬灵：摄魂与神刺交替，精神压制",
+      "captureSpeciesId": null,
+      "minRealm": "金丹",
+      "drops": {
+        "spiritStones": [30, 60],
+        "materials": [
+          { "templateId": "mat_void_essence", "name": "虚影精华", "rarity": "稀有", "chance": 0.38 }
+        ]
+      }
+    },
+    "ancient_drake": {
+      "name": "幼古龙裔",
+      "portrait": "龙",
+      "realmId": 3,
+      "realmLayer": 2,
+      "statWeights": { "力量": 2, "耐力": 1.5, "灵力": 1.8 },
+      "skills": ["pet_drake_breath", "spell_monster_flame_burst", "spell_iron_guard"],
+      "trait": "龙息：幼龙息与炎爆，偶有护体",
+      "captureSpeciesId": "pet_drake",
+      "minRealm": "元婴",
+      "drops": {
+        "spiritStones": [40, 90],
+        "materials": [
+          { "templateId": "mat_drake_scale", "name": "龙鳞碎片", "rarity": "传说", "chance": 0.3 },
+          { "templateId": "egg_006", "kind": "egg", "chance": 0.05 }
+        ]
+      }
+    },
+    "marsh_sludge": {
+      "name": "沼泥魅",
+      "portrait": "魅",
+      "realmId": 0,
+      "realmLayer": 4,
+      "statWeights": { "灵力": 1.6, "精神": 1.4, "敏捷": 1.2 },
+      "skills": ["spell_monster_poison_fang", "spell_monster_mist_step", "spell_mana_bolt"],
+      "trait": "沼毒：毒咒与雾隐，偏阴柔",
+      "captureSpeciesId": null,
+      "minRealm": "练气",
+      "drops": {
+        "spiritStones": [6, 14],
+        "materials": [
+          { "templateId": "herb_007", "name": "雾露菇", "rarity": "平凡", "chance": 0.45 },
+          { "templateId": "herb_003", "name": "寒玉菇", "rarity": "平凡", "chance": 0.35 }
+        ]
+      }
+    },
+    "iron_tunnel_scarab": {
+      "name": "蚀甲矿虫",
+      "portrait": "石",
+      "realmId": 0,
+      "realmLayer": 6,
+      "statWeights": { "耐力": 2.2, "力量": 1.3 },
+      "skills": ["spell_monster_rock_slam", "spell_iron_guard", "spell_monster_iron_hide"],
+      "trait": "矿蚀：岩击护体，耐打反击",
+      "captureSpeciesId": null,
+      "minRealm": "练气",
+      "drops": {
+        "spiritStones": [8, 18],
+        "materials": [
+          { "templateId": "herb_006", "name": "铁线蕨", "rarity": "平凡", "chance": 0.5 },
+          { "templateId": "mat_iron_shard", "name": "断铁片", "rarity": "平凡", "chance": 0.35 }
+        ]
+      }
+    },
+    "frost_wisp": {
+      "name": "冰魄游魂",
+      "portrait": "影",
+      "realmId": 1,
+      "realmLayer": 2,
+      "statWeights": { "灵力": 2.2, "精神": 1.6 },
+      "skills": ["spell_monster_frost_shard", "spell_soul_lance", "spell_mana_bolt"],
+      "trait": "寒魄：冰咒与神刺并用",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [14, 32],
+        "materials": [
+          { "templateId": "herb_022", "name": "冰魄莲", "rarity": "稀有", "chance": 0.38 }
+        ]
+      }
+    },
+    "sand_scorpion": {
+      "name": "赤沙毒蝎",
+      "portrait": "蛇",
+      "realmId": 1,
+      "realmLayer": 3,
+      "statWeights": { "敏捷": 2, "力量": 1.4 },
+      "skills": ["spell_monster_poison_fang", "spell_monster_wild_rush", "spell_wind_step"],
+      "trait": "沙毒：毒牙冲撞，敏捷极高",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [12, 28],
+        "materials": [
+          { "templateId": "herb_023", "name": "沙棘", "rarity": "珍品", "chance": 0.42 }
+        ]
+      }
+    },
+    "abyss_ghost_cultivator": {
+      "name": "堕魂修士",
+      "portrait": "修",
+      "realmId": 2,
+      "realmLayer": 4,
+      "statWeights": { "灵力": 2, "精神": 1.8 },
+      "skills": ["spell_monster_soul_drain", "spell_soul_lance", "spell_monster_spirit_wail"],
+      "trait": "噬魂：堕魂咒法三连",
+      "captureSpeciesId": null,
+      "minRealm": "金丹",
+      "drops": {
+        "spiritStones": [28, 58],
+        "materials": [
+          { "templateId": "herb_011", "name": "幽魂苔", "rarity": "稀有", "chance": 0.4 }
+        ]
+      }
+    },
+    "ruins_pill_guardian": {
+      "name": "丹墟守傀",
+      "portrait": "石",
+      "realmId": 2,
+      "realmLayer": 5,
+      "statWeights": { "耐力": 2.5, "灵力": 1.2 },
+      "skills": ["spell_iron_guard", "spell_monster_rock_slam", "spell_mana_bolt"],
+      "trait": "丹煞：岩甲护体，咒火齐发",
+      "captureSpeciesId": null,
+      "minRealm": "金丹",
+      "drops": {
+        "spiritStones": [32, 65],
+        "materials": [
+          { "templateId": "mat_golem_core", "name": "石兽核", "rarity": "珍品", "chance": 0.3 }
+        ]
+      }
+    },
+    "chaos_lotus_demon": {
+      "name": "混沌莲魔",
+      "portrait": "妖",
+      "realmId": 3,
+      "realmLayer": 4,
+      "statWeights": { "灵力": 2.5, "力量": 1.5, "精神": 1.5 },
+      "skills": [
+        "spell_monster_plague_mist",
+        "spell_qingyun_thunder_chant",
+        "spell_monster_soul_drain",
+        "spell_iron_guard"
+      ],
+      "trait": "混沌：疫瘴、雷咒、摄魂混杂的莲魔",
+      "captureSpeciesId": null,
+      "minRealm": "炼虚",
+      "drops": {
+        "spiritStones": [80, 160],
+        "materials": [
+          { "templateId": "herb_030", "name": "混沌莲子", "rarity": "仙珍", "chance": 0.15 }
+        ]
+      }
+    },
+    "moss_toad": {
+      "name": "碧苔蟾",
+      "portrait": "魅",
+      "realmId": 0,
+      "realmLayer": 2,
+      "statWeights": { "耐力": 1.5, "灵力": 1.4, "精神": 1.2 },
+      "skills": ["spell_monster_poison_fang", "spell_monster_mist_step"],
+      "trait": "苔毒：耐打，毒咒与雾隐交替",
+      "captureSpeciesId": null,
+      "minRealm": "练气",
+      "drops": {
+        "spiritStones": [5, 14],
+        "materials": [
+          { "templateId": "herb_007", "name": "雾露菇", "rarity": "平凡", "chance": 0.5 },
+          { "templateId": "eq_moss_toad_amulet", "kind": "equipment", "chance": 0.04, "name": "苔蟾灵佩", "rarity": "平凡" }
+        ]
+      }
+    },
+    "iron_boar": {
+      "name": "刚鬃野猪",
+      "portrait": "兽",
+      "realmId": 0,
+      "realmLayer": 5,
+      "statWeights": { "力量": 2.2, "耐力": 1.8 },
+      "skills": ["spell_monster_wild_rush", "spell_body_strike", "spell_monster_blood_frenzy"],
+      "trait": "刚鬃：蛮力冲撞，濒死狂化",
+      "captureSpeciesId": null,
+      "minRealm": "练气",
+      "drops": {
+        "spiritStones": [7, 18],
+        "materials": [
+          { "templateId": "mat_beast_hide", "name": "妖兽皮", "rarity": "平凡", "chance": 0.45 },
+          { "templateId": "eq_iron_boar_belt", "kind": "equipment", "chance": 0.05, "name": "刚鬃束腰", "rarity": "平凡" }
+        ]
+      }
+    },
+    "phantom_moth": {
+      "name": "幻光蛾",
+      "portrait": "蝠",
+      "realmId": 0,
+      "realmLayer": 4,
+      "statWeights": { "敏捷": 2.2, "灵力": 1.5 },
+      "skills": ["spell_monster_mist_step", "spell_mana_bolt"],
+      "trait": "磷粉：高速咒击，难以锁定",
+      "captureSpeciesId": null,
+      "minRealm": "练气",
+      "drops": {
+        "spiritStones": [6, 15],
+        "materials": [
+          { "templateId": "mat_spirit_moss", "name": "灵苔", "rarity": "平凡", "chance": 0.4 }
+        ]
+      }
+    },
+    "plague_rat_king": {
+      "name": "疫鼠王",
+      "portrait": "妖",
+      "realmId": 0,
+      "realmLayer": 4,
+      "statWeights": { "敏捷": 1.8, "灵力": 1.6, "精神": 1.2 },
+      "skills": ["spell_monster_plague_mist", "spell_monster_poison_fang", "spell_monster_wild_rush"],
+      "trait": "疫瘴：毒雾与撕咬并用",
+      "captureSpeciesId": null,
+      "minRealm": "练气",
+      "drops": {
+        "spiritStones": [8, 16],
+        "materials": [
+          { "templateId": "eq_plague_mask", "kind": "equipment", "chance": 0.045, "name": "疫瘴面罩", "rarity": "珍品" }
+        ]
+      }
+    },
+    "blood_mantis": {
+      "name": "血镰螳",
+      "portrait": "妖",
+      "realmId": 1,
+      "realmLayer": 1,
+      "statWeights": { "敏捷": 2.5, "力量": 1.6 },
+      "skills": ["spell_monster_poison_fang", "spell_monster_mist_step", "spell_wind_step"],
+      "trait": "血镰：极速连斩，毒牙补刀",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [14, 30],
+        "materials": [
+          { "templateId": "eq_blood_mantis_gauntlet", "kind": "equipment", "chance": 0.05, "name": "血镰护手", "rarity": "珍品" }
+        ]
+      }
+    },
+    "ember_tiger": {
+      "name": "炎纹虎",
+      "portrait": "兽",
+      "realmId": 1,
+      "realmLayer": 4,
+      "statWeights": { "力量": 2.3, "敏捷": 1.5, "灵力": 1.2 },
+      "skills": ["spell_monster_flame_burst", "spell_monster_blood_frenzy", "pet_wolf_rend"],
+      "trait": "炎纹：炎爆后嗜血扑杀",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [18, 38],
+        "materials": [
+          { "templateId": "mat_salamander_scale", "name": "火蜥鳞", "rarity": "珍品", "chance": 0.35 },
+          { "templateId": "eq_ember_tiger_cloak", "kind": "equipment", "chance": 0.04, "name": "炎纹虎皮氅", "rarity": "稀有" }
+        ]
+      }
+    },
+    "thunder_hawk": {
+      "name": "雷鹏妖",
+      "portrait": "蝠",
+      "realmId": 1,
+      "realmLayer": 5,
+      "statWeights": { "敏捷": 2.2, "灵力": 2 },
+      "skills": ["spell_monster_thunder_strike", "spell_qingyun_thunder_chant", "spell_wind_step"],
+      "trait": "雷翼：双雷咒压制空中目标",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [20, 42],
+        "materials": [
+          { "templateId": "mat_thunder_membrane", "name": "雷膜", "rarity": "珍品", "chance": 0.4 },
+          { "templateId": "eq_thunder_hawk_feather", "kind": "equipment", "chance": 0.04, "name": "雷鹏羽饰", "rarity": "稀有" }
+        ]
+      }
+    },
+    "frost_yak": {
+      "name": "寒荒牦",
+      "portrait": "石",
+      "realmId": 1,
+      "realmLayer": 2,
+      "statWeights": { "耐力": 2.8, "力量": 1.4 },
+      "skills": ["spell_monster_frost_shard", "spell_monster_iron_hide", "spell_monster_rock_slam"],
+      "trait": "寒甲：厚皮护体，冰碎片反击",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [13, 28],
+        "materials": [
+          { "templateId": "herb_022", "name": "冰魄莲", "rarity": "稀有", "chance": 0.32 },
+          { "templateId": "eq_frost_yak_boots", "kind": "equipment", "chance": 0.045, "name": "寒牦踏雪履", "rarity": "珍品" }
+        ]
+      }
+    },
+    "bone_specter": {
+      "name": "白骨阴兵",
+      "portrait": "灵",
+      "realmId": 1,
+      "realmLayer": 3,
+      "statWeights": { "力量": 1.6, "精神": 2, "灵力": 1.5 },
+      "skills": ["spell_monster_bone_cleave", "spell_monster_spirit_wail", "spell_monster_soul_drain"],
+      "trait": "阴兵：骨斩接怨啸，善破精神",
+      "captureSpeciesId": null,
+      "minRealm": "筑基",
+      "drops": {
+        "spiritStones": [15, 34],
+        "materials": [
+          { "templateId": "herb_011", "name": "幽魂苔", "rarity": "稀有", "chance": 0.38 },
+          { "templateId": "eq_bone_specter_ring", "kind": "equipment", "chance": 0.04, "name": "白骨指环", "rarity": "珍品" }
+        ]
+      }
+    },
+    "shadow_imp": {
+      "name": "影魍",
+      "portrait": "影",
+      "realmId": 2,
+      "realmLayer": 2,
+      "statWeights": { "灵力": 2.2, "敏捷": 1.8, "精神": 1.6 },
+      "skills": ["spell_monster_soul_drain", "spell_monster_mist_step", "spell_soul_lance"],
+      "trait": "影遁：摄魂后雾隐脱离",
+      "captureSpeciesId": null,
+      "minRealm": "金丹",
+      "drops": {
+        "spiritStones": [26, 52],
+        "materials": [
+          { "templateId": "mat_void_essence", "name": "虚影精华", "rarity": "稀有", "chance": 0.35 }
+        ]
+      }
+    },
+    "mad_alchemist": {
+      "name": "疯炼丹师",
+      "portrait": "修",
+      "realmId": 2,
+      "realmLayer": 4,
+      "statWeights": { "灵力": 2, "精神": 1.8, "耐力": 1.2 },
+      "skills": ["spell_monster_plague_mist", "spell_monster_flame_burst", "spell_monster_iron_hide"],
+      "trait": "丹煞：疫火毒三系齐出",
+      "captureSpeciesId": null,
+      "minRealm": "金丹",
+      "drops": {
+        "spiritStones": [30, 58],
+        "materials": [
+          { "templateId": "herb_020", "name": "赤焰花", "rarity": "珍品", "chance": 0.4 },
+          { "templateId": "eq_mad_alchemist_cauldron", "kind": "equipment", "chance": 0.035, "name": "残破丹炉印", "rarity": "稀有" }
+        ]
+      }
+    },
+    "lava_golem": {
+      "name": "熔岩魔傀",
+      "portrait": "石",
+      "realmId": 2,
+      "realmLayer": 6,
+      "statWeights": { "耐力": 2.6, "力量": 1.8, "灵力": 1.4 },
+      "skills": ["spell_monster_rock_slam", "spell_monster_flame_burst", "spell_monster_iron_hide"],
+      "trait": "熔核：岩击后炎爆，岩甲常驻",
+      "captureSpeciesId": null,
+      "minRealm": "金丹",
+      "drops": {
+        "spiritStones": [34, 68],
+        "materials": [
+          { "templateId": "mat_golem_core", "name": "石兽核", "rarity": "珍品", "chance": 0.38 },
+          { "templateId": "eq_lava_golem_bracer", "kind": "equipment", "chance": 0.04, "name": "熔岩臂铠", "rarity": "稀有" }
+        ]
+      }
+    },
+    "void_crow": {
+      "name": "虚空鸦",
+      "portrait": "影",
+      "realmId": 3,
+      "realmLayer": 3,
+      "statWeights": { "灵力": 2.4, "精神": 2.2, "敏捷": 1.5 },
+      "skills": ["spell_monster_soul_drain", "spell_monster_thunder_strike", "spell_soul_lance"],
+      "trait": "虚鸣：摄魂雷咒贯穿神识",
+      "captureSpeciesId": null,
+      "minRealm": "元婴",
+      "drops": {
+        "spiritStones": [45, 85],
+        "materials": [
+          { "templateId": "mat_void_essence", "name": "虚影精华", "rarity": "传说", "chance": 0.28 },
+          { "templateId": "eq_void_crow_mask", "kind": "equipment", "chance": 0.03, "name": "虚空鸦面", "rarity": "传说" }
+        ]
+      }
+    },
+    "coral_serpent": {
+      "name": "珊瑚毒蛇",
+      "portrait": "蛇",
+      "realmId": 2,
+      "realmLayer": 4,
+      "statWeights": { "敏捷": 2.3, "灵力": 2 },
+      "skills": ["pet_serpent_venom", "spell_monster_poison_fang", "spell_wind_step"],
+      "trait": "珊瑚毒：双毒咒叠层侵蚀",
+      "captureSpeciesId": "pet_serpent",
+      "minRealm": "金丹",
+      "drops": {
+        "spiritStones": [28, 55],
+        "materials": [
+          { "templateId": "mat_serpent_gall", "name": "蛇胆", "rarity": "稀有", "chance": 0.42 },
+          { "templateId": "eq_coral_serpent_blade", "kind": "equipment", "chance": 0.04, "name": "珊瑚蛇牙刃", "rarity": "稀有" }
+        ]
+      }
+    }
+  },
+  "ai": {
+    "preferLowHpTarget": true,
+    "skillChance": 0.65
+  },
+  "flee": {
+    "baseChance": 0.28,
+    "perAgility": 0.005,
+    "minChance": 0.1,
+    "maxChance": 0.85,
+    "note": "逃跑成功率 = clamp(min,max, base + 敏捷×perAgility)；成功脱离战局，失败则跳过本回合"
+  },
+  "defeatHpRestorePct": 0.15,
+  "defeatHpRestoreNote": "战斗失败（含逃跑失败）后，气血至少恢复至最大气血的该比例"
+}

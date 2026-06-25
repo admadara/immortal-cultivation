@@ -1,0 +1,208 @@
+{
+  "tickIntervalSec": 3,
+  "input": {
+    "maxHerbsPerTick": 1,
+    "herbEffectiveNextTick": true,
+    "note": "每秒最多投入 1 味药材；本 tick 末入队，下一 tick 起参与融药"
+  },
+  "session": {
+    "maxConcurrentPerUser": 1,
+    "staminaPerTick": 1,
+    "disconnectPolicy": "explode",
+    "note": "每人同时仅一场炼丹；掉线/中断视为炸炉"
+  },
+  "cycle": {
+    "attributes": ["金", "木", "水", "火", "土", "阴", "阳"],
+    "extract": {
+      "perHerbPerAttr": 1,
+      "rule": "鼎内每味药材：若某属性值 >= 1，则该属性 -1；否则不变",
+      "depletedHerb": "药材七维均为 0 时移出鼎"
+    },
+    "transfer": {
+      "rule": "药液某属性 += 本周期所有药材在该属性上减少的总量"
+    },
+    "consolidateSnapshot": "本 tick 完成「入液 → 五行 → 阴阳」后读取药液；凝丹请求若在本 tick 内，排队至 tick 结束",
+    "wuxingProcessOrder": ["金", "木", "土", "水", "火"]
+  },
+  "temperature": {
+    "initial": 20,
+    "explodeWhenAboveMax": true,
+    "allowOverheatBuffer": 50,
+    "overheatNote": "炉温 > T_max 且 <= T_max + allowOverheatBuffer 为高危过热区，仍可持续炼制；> T_max + buffer 立即炸炉",
+    "cauldronHasCooling": false,
+    "cauldronBaseMax": {
+      "平凡": 80,
+      "珍品": 110,
+      "稀有": 145,
+      "传说": 185,
+      "仙珍": 230
+    },
+    "cauldronMaxBonus": {
+      "火": 0.8,
+      "土": 0.3
+    },
+    "heatPerTick": {
+      "note": "药鼎本身不降温。升温仅来自丹火；融蚀强度与升温分离",
+      "attributelessFire": {
+        "label": "凡火",
+        "heat": 8
+      },
+      "attributedFire": {
+        "base": 2,
+        "from火": 0.15,
+        "from阳": 0.05,
+        "rarityHeatScale": {
+          "平凡": 1,
+          "珍品": 0.85,
+          "稀有": 0.7,
+          "传说": 0.55,
+          "仙珍": 0.45
+        },
+        "formula": "heat = (base + floor(火*from火) + floor(阳*from阳)) * rarityHeatScale[rarity]；品阶越高升温越慢、越易控温"
+      }
+    },
+    "coolPerTick": {
+      "note": "仅来自丹火实例的 cool 词条（高级火可自带降温）；药鼎水/金不再提供 cool",
+      "fromPillFireTag": "coolPerTick",
+      "default": 0
+    },
+    "formula": {
+      "T_max": "cauldronBaseMax[rarity] + floor(cauldron.火 * 0.8) + floor(cauldron.土 * 0.3)",
+      "deltaT": "heat - cool"
+    },
+    "highTierCauldronBonus": {
+      "note": "高风险高操作高收益：高品阶鼎提高炸炉上限、成丹产出倍率、炸炉负面减免",
+      "pillYieldMultiplier": { "平凡": 1, "珍品": 1.05, "稀有": 1.12, "传说": 1.2, "仙珍": 1.35 },
+      "explosionDebuffReduction": { "平凡": 0, "珍品": 0.05, "稀有": 0.1, "传说": 0.15, "仙珍": 0.22 }
+    }
+  },
+  "explosion": {
+    "rarityCoeff": {
+      "平凡": 0,
+      "珍品": 0.05,
+      "稀有": 0.1,
+      "传说": 0.15,
+      "仙珍": 0.2
+    },
+    "P_debuff": "min(0.95, 0.35 + rarityCoeff + (T - T_max) / T_max * 0.3)",
+    "intensityK": "(1 + rarityCoeff * 2) * (1 + (T - T_max) / max(T_max, 1)) * (1 + (cauldron.火 + cauldron.阴) / 200) * (1 - explosionDebuffReduction[cauldronRarity])",
+    "expLoss": {
+      "P_hit": "min(0.90, 0.50 + cauldron.火/200 + rarityCoeff)",
+      "amount": "floor(realmLayerExp * 0.08 * K), min 10, max realmLayerExp * 0.5"
+    },
+    "rootLoss": {
+      "P_hit": "min(0.85, 0.40 + cauldron.阴/150 + cauldron.阳/300 + rarityCoeff)",
+      "affectedRoots": "min(3, 1 + floor(cauldron.阴 / 40))",
+      "perRoot": "floor(1 + K * (0.5 + cauldron.阴/100)), cap 15 per root, floor 1%"
+    },
+    "herbReturn": {
+      "rate": 0.5,
+      "rule": "炸炉后鼎内未耗尽药材按剩余属性比例折算，返还仓库实例（rate 为折算系数）",
+      "liquidDiscard": true,
+      "note": "药液清空；部分返还，非全损"
+    }
+  },
+  "wuxingReaction": {
+    "pairs": [
+      { "克": "金", "被克": "木" },
+      { "克": "木", "被克": "土" },
+      { "克": "土", "被克": "水" },
+      { "克": "水", "被克": "火" },
+      { "克": "火", "被克": "金" }
+    ],
+    "processOrder": ["金", "木", "土", "水", "火"],
+    "delta": {
+      "min": 1,
+      "max": 3,
+      "formula": "clamp(1, floor(sqrt(药液[克] * 药液[被克]) / 5), 3)",
+      "target": "仅减少被克方属性"
+    }
+  },
+  "yinyangReaction": {
+    "whenBothPresent": true,
+    "delta": {
+      "min": 1,
+      "max": 3,
+      "formula": "clamp(1, floor((阴 + 阳) / 20), 3)",
+      "target": "阴、阳同步减少"
+    },
+    "expBonusOnPill": {
+      "rule": "仅统计丹方 need / liquid 中声明的阴、阳维参与加成",
+      "formula": "floor((阴_计 + 阳_计) * 2 * (1 + pillRarityCoeff))",
+      "cap": 500,
+      "pillRarityCoeff": {
+        "平凡": 0,
+        "珍品": 0.1,
+        "稀有": 0.2,
+        "传说": 0.35,
+        "仙珍": 0.5
+      }
+    }
+  },
+  "pillFire": {
+    "attributeless": {
+      "rule": "金木水火土阴阳均为 0",
+      "label": "无属性凡火"
+    },
+    "fuel": {
+      "consumePerTick": 1,
+      "unit": "火种",
+      "tradable": true,
+      "repairable": false,
+      "note": "可买卖、不可修理；fuelMax 随稀有度递增",
+      "defaultFuelMax": { "平凡": 300, "珍品": 600, "稀有": 1200, "传说": 2400, "仙珍": 5000 }
+    },
+    "digest": {
+      "basePerHerbPerTick": 1,
+      "baseTargetRule": "每味药材每周期额外 −1：在其 >0 的属性中取数值最高的一维；并列按 金→木→土→水→火→阴→阳",
+      "extraPerAttr": {
+        "when": "丹火[attr] >= 1 且 药材[attr] >= 1",
+        "formula": "clamp(1, floor(pillFire[attr] / 10), 5)"
+      },
+      "highTierFireBonus": {
+        "note": "高品阶火融蚀更强，配合慢升温形成「难控但高效」",
+        "digestMultiplier": { "平凡": 1, "珍品": 1.1, "稀有": 1.25, "传说": 1.4, "仙珍": 1.6 }
+      }
+    },
+    "cycleOrder": ["投入结算(上秒入队药材)", "自然融出", "丹火融蚀", "入液", "五行相克", "阴阳"]
+  },
+  "craftBonuses": {
+    "note": "药材模板 pillBonuses：凝丹时按本炉投入次数汇总，写入丹药 meta.craftBonuses，服用时叠加",
+    "stackModes": {
+      "once": "该味药本炉使用过即生效一次（与投入次数无关）",
+      "per_use": "按该味药投入次数叠乘固定加成"
+    },
+    "bonusTypes": {
+      "exp_flat": "服用经验丹时额外 +amount",
+      "exp_percent": "在（基础经验+固定加成）上再 ×(1+percent)，多种 percent 相加",
+      "root_extra": "对丹方 root_perfection 效果额外 +delta%"
+    }
+  },
+  "consolidate": {
+    "matchModes": ["satisfy", "range"],
+    "satisfy": {
+      "rule": "各维满足丹方药液：金木水火土阴阳均为 药液≥目标（目标为0即≥0即可）；满足条件的已学丹方进入候选池"
+    },
+    "range": {
+      "rule": "matchType=range 的丹方：按 liquidRange / need_sum_wuxing 等区间判定，且其它维为 0（见 pills.json）"
+    },
+    "poolRoll": {
+      "rule": "候选池必含废丹；废丹权重由丹炉+丹火稀有度映射 5%～30%；其余按 exp(-距离×closenessDecay) 加权随机",
+      "note": "精确匹配不再保证成丹，药液越接近目标丹方权重越高"
+    },
+    "fallbackPillId": "pill_000",
+    "wasteWeightMin": 0.05,
+    "wasteWeightMax": 0.3,
+    "closenessDecay": 0.35,
+    "rarityTier": {
+      "平凡": 1,
+      "珍品": 1.4,
+      "稀有": 2,
+      "传说": 3,
+      "仙珍": 5
+    },
+    "requiredMaterials": "部分丹方 requiredHerbTemplateIds 要求本炉曾投入对应药材",
+    "minRealm": "带 minRealm 的丹方需境界达标方可炼制与服用",
+    "requiresRecipeItem": "仓库须持有对应「丹方」道具方可进入候选池（直购成丹不受影响）"
+  }
+}

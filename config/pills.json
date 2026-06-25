@@ -1,0 +1,1023 @@
+{
+  "matchMode": "exact",
+  "matchNote": "默认 exact；matchType=range 为区间丹（杂色丹等）。无匹配则废丹 pill_000",
+  "matchTypes": {
+    "exact": "凝丹进池：七维药液≥liquid 各维目标（含阴阳；0 即≥0）；成丹按接近度随机",
+    "range": "按 liquidRange 判定；其它维须为 0；优先级低于 exact"
+  },
+  "rarityOrder": [
+    "平凡",
+    "珍品",
+    "稀有",
+    "传说",
+    "仙珍"
+  ],
+  "yinYangAttach": true,
+  "pills": [
+    {
+      "id": "pill_000",
+      "name": "废丹",
+      "rarity": "平凡",
+      "isFallback": true,
+      "effects": [
+        {
+          "type": "exp",
+          "base": 5
+        },
+        {
+          "type": "attr_random",
+          "count": 1,
+          "delta": -1
+        }
+      ]
+    },
+    {
+      "id": "pill_100",
+      "name": "引气丹",
+      "rarity": "平凡",
+      "liquid": {
+        "金": 2,
+        "木": 2,
+        "水": 2,
+        "火": 2,
+        "土": 2,
+        "阴": 0,
+        "阳": 0
+      },
+      "effects": [
+        {
+          "type": "exp",
+          "base": 15
+        }
+      ],
+      "note": "新手：五行各2，易炼"
+    },
+    {
+      "id": "pill_101",
+      "name": "固元丹",
+      "rarity": "平凡",
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 0,
+        "火": 0,
+        "土": 5,
+        "阴": 0,
+        "阳": 0
+      },
+      "effects": [
+        {
+          "type": "exp",
+          "base": 25
+        }
+      ]
+    },
+    {
+      "id": "pill_102",
+      "name": "清心丹",
+      "rarity": "平凡",
+      "liquid": {
+        "金": 0,
+        "木": 4,
+        "水": 4,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      },
+      "effects": [
+        {
+          "type": "exp",
+          "base": 30
+        },
+        {
+          "type": "attr",
+          "水": 1,
+          "木": 1,
+          "durationSec": 1800
+        }
+      ],
+      "note": "新手：双属性低门槛"
+    },
+    {
+      "id": "pill_103",
+      "name": "养气丹",
+      "rarity": "平凡",
+      "liquid": {
+        "金": 0,
+        "木": 3,
+        "水": 3,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      },
+      "effects": [{ "type": "exp", "base": 20 }],
+      "note": "新手：木水各3"
+    },
+    {
+      "id": "pill_104",
+      "name": "暖脉丹",
+      "rarity": "平凡",
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 0,
+        "火": 3,
+        "土": 0,
+        "阴": 0,
+        "阳": 2
+      },
+      "effects": [{ "type": "exp", "base": 18 }],
+      "note": "新手：火阳偏温"
+    },
+    {
+      "id": "pill_099",
+      "name": "杂色丹",
+      "rarity": "平凡",
+      "matchType": "range",
+      "liquidRange": {
+        "need_sum_wuxing": { "min": 5, "max": 29 },
+        "otherDimsMustBeZero": true
+      },
+      "effects": [
+        { "type": "exp", "base": 20 },
+        { "type": "attr_random", "count": 2, "delta": 1 }
+      ],
+      "note": "区间丹：五行之和 5～29，阴阴阳阳均为 0"
+    },
+    {
+      "id": "pill_001",
+      "name": "金相丹",
+      "rarity": "平凡",
+      "effects": [
+        {
+          "type": "attr",
+          "金": 3,
+          "durationSec": 3600
+        }
+      ],
+      "liquid": {
+        "金": 10,
+        "木": 0,
+        "水": 0,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_002",
+      "name": "木相丹",
+      "rarity": "平凡",
+      "effects": [
+        {
+          "type": "attr",
+          "木": 3,
+          "durationSec": 3600
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 10,
+        "水": 0,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_003",
+      "name": "水相丹",
+      "rarity": "平凡",
+      "effects": [
+        {
+          "type": "attr",
+          "水": 3,
+          "durationSec": 3600
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 10,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_004",
+      "name": "火相丹",
+      "rarity": "平凡",
+      "effects": [
+        {
+          "type": "attr",
+          "火": 3,
+          "durationSec": 3600
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 0,
+        "火": 10,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_005",
+      "name": "土相丹",
+      "rarity": "平凡",
+      "effects": [
+        {
+          "type": "attr",
+          "土": 3,
+          "durationSec": 3600
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 0,
+        "火": 0,
+        "土": 10,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_006",
+      "name": "金灵丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "attr",
+          "金": 8,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 50
+        }
+      ],
+      "liquid": {
+        "金": 25,
+        "木": 0,
+        "水": 0,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_007",
+      "name": "木灵丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "attr",
+          "木": 8,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 50
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 25,
+        "水": 0,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_008",
+      "name": "水灵丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "attr",
+          "水": 8,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 50
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 25,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_009",
+      "name": "火灵丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "attr",
+          "火": 8,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 50
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 0,
+        "火": 25,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_010",
+      "name": "土灵丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "attr",
+          "土": 8,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 50
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 0,
+        "火": 0,
+        "土": 25,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_011",
+      "name": "金木合气丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "attr",
+          "金": 5,
+          "木": 5,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 120
+        }
+      ],
+      "liquid": {
+        "金": 15,
+        "木": 15,
+        "水": 0,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_012",
+      "name": "木水滋元丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "attr",
+          "木": 5,
+          "水": 5,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 120
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 15,
+        "水": 15,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_013",
+      "name": "水火既济丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "attr",
+          "水": 5,
+          "火": 5,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 120
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 15,
+        "火": 15,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_014",
+      "name": "火土培元丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "attr",
+          "火": 5,
+          "土": 5,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 120
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 0,
+        "火": 15,
+        "土": 15,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_015",
+      "name": "土金固元丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "attr",
+          "土": 5,
+          "金": 5,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 120
+        }
+      ],
+      "liquid": {
+        "金": 15,
+        "木": 0,
+        "水": 0,
+        "火": 0,
+        "土": 15,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_016",
+      "name": "五行均衡丹",
+      "rarity": "稀有",
+      "effects": [
+        {
+          "type": "attr",
+          "金": 4,
+          "木": 4,
+          "水": 4,
+          "火": 4,
+          "土": 4,
+          "durationSec": 7200
+        },
+        {
+          "type": "exp",
+          "base": 200
+        }
+      ],
+      "liquid": {
+        "金": 8,
+        "木": 8,
+        "水": 8,
+        "火": 8,
+        "土": 8,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_020",
+      "name": "练气破境丹",
+      "rarity": "珍品",
+      "suggestRealm": "练气",
+      "effects": [
+        {
+          "type": "exp",
+          "base": 300
+        }
+      ],
+      "liquid": {
+        "金": 6,
+        "木": 6,
+        "水": 6,
+        "火": 6,
+        "土": 6,
+        "阴": 0,
+        "阳": 0
+      },
+      "minRealm": "练气"
+    },
+    {
+      "id": "pill_021",
+      "name": "筑基凝元丹",
+      "rarity": "稀有",
+      "suggestRealm": "筑基",
+      "effects": [
+        {
+          "type": "exp",
+          "base": 3000
+        }
+      ],
+      "liquid": {
+        "金": 15,
+        "木": 15,
+        "水": 15,
+        "火": 15,
+        "土": 15,
+        "阴": 0,
+        "阳": 0
+      },
+      "minRealm": "筑基"
+    },
+    {
+      "id": "pill_022",
+      "name": "金丹蕴丹",
+      "rarity": "稀有",
+      "suggestRealm": "金丹",
+      "effects": [
+        {
+          "type": "exp",
+          "base": 30000
+        }
+      ],
+      "liquid": {
+        "金": 35,
+        "木": 35,
+        "水": 35,
+        "火": 35,
+        "土": 35,
+        "阴": 0,
+        "阳": 0
+      },
+      "minRealm": "金丹"
+    },
+    {
+      "id": "pill_023",
+      "name": "破婴丹",
+      "rarity": "传说",
+      "suggestRealm": "元婴",
+      "effects": [
+        {
+          "type": "exp",
+          "base": 300000
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 40,
+        "火": 60,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      },
+      "minRealm": "元婴"
+    },
+    {
+      "id": "pill_024",
+      "name": "化神照骨丹",
+      "rarity": "传说",
+      "suggestRealm": "化神",
+      "effects": [
+        {
+          "type": "exp",
+          "base": 3000000
+        }
+      ],
+      "liquidVariants": [
+        {
+          "金": 240,
+          "木": 240,
+          "水": 240,
+          "火": 240,
+          "土": 240,
+          "阴": 30,
+          "阳": 0
+        },
+        {
+          "金": 240,
+          "木": 240,
+          "水": 240,
+          "火": 240,
+          "土": 240,
+          "阴": 0,
+          "阳": 30
+        }
+      ],
+      "minRealm": "化神",
+      "requiredHerbTemplateIds": [
+        "herb_010"
+      ]
+    },
+    {
+      "id": "pill_030",
+      "name": "洗髓丹",
+      "rarity": "稀有",
+      "effects": [
+        {
+          "type": "root_perfection",
+          "mode": "random_one",
+          "min": 3,
+          "max": 8
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 20,
+        "水": 20,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_031",
+      "name": "补根丹",
+      "rarity": "珍品",
+      "effects": [
+        {
+          "type": "root_perfection",
+          "mode": "lowest",
+          "delta": 5
+        }
+      ],
+      "liquid": {
+        "金": 15,
+        "木": 0,
+        "水": 0,
+        "火": 0,
+        "土": 25,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_032",
+      "name": "天灵根露",
+      "rarity": "传说",
+      "effects": [
+        {
+          "type": "root_perfection",
+          "mode": "all",
+          "delta": 2,
+          "cap": 100
+        }
+      ],
+      "liquid": {
+        "金": 20,
+        "木": 20,
+        "水": 20,
+        "火": 20,
+        "土": 20,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_033",
+      "name": "废脉丹",
+      "rarity": "稀有",
+      "effects": [
+        {
+          "type": "root_perfection",
+          "mode": "random_one",
+          "min": -10,
+          "max": -5
+        }
+      ],
+      "liquid": {
+        "金": 30,
+        "木": 0,
+        "水": 0,
+        "火": 30,
+        "土": 0,
+        "阴": 0,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_040",
+      "name": "阴阳调和丹",
+      "rarity": "稀有",
+      "effects": [
+        {
+          "type": "attr",
+          "阴": 5,
+          "阳": 5,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 500,
+          "yinYangBonus": true
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 0,
+        "火": 0,
+        "土": 0,
+        "阴": 15,
+        "阳": 15
+      }
+    },
+    {
+      "id": "pill_041",
+      "name": "纯阴丹",
+      "rarity": "稀有",
+      "effects": [
+        {
+          "type": "attr",
+          "阴": 10,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 800,
+          "yinYangBonus": true
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 0,
+        "火": 0,
+        "土": 0,
+        "阴": 25,
+        "阳": 0
+      }
+    },
+    {
+      "id": "pill_042",
+      "name": "纯阳丹",
+      "rarity": "稀有",
+      "effects": [
+        {
+          "type": "attr",
+          "阳": 10,
+          "durationSec": 3600
+        },
+        {
+          "type": "exp",
+          "base": 800,
+          "yinYangBonus": true
+        }
+      ],
+      "liquid": {
+        "金": 0,
+        "木": 0,
+        "水": 0,
+        "火": 0,
+        "土": 0,
+        "阴": 0,
+        "阳": 25
+      }
+    },
+    {
+      "id": "pill_043",
+      "name": "九转还魂丹",
+      "rarity": "传说",
+      "effects": [
+        {
+          "type": "exp",
+          "base": 2000,
+          "yinYangBonus": true
+        },
+        {
+          "type": "clear_flag",
+          "flag": "explosion_debuff"
+        }
+      ],
+      "liquid": {
+        "金": 20,
+        "木": 20,
+        "水": 20,
+        "火": 20,
+        "土": 20,
+        "阴": 20,
+        "阳": 20
+      }
+    },
+    {
+      "id": "pill_044",
+      "name": "渡劫护心丹",
+      "rarity": "仙珍",
+      "suggestRealm": "渡劫",
+      "effects": [
+        {
+          "type": "exp",
+          "base": 5000000,
+          "yinYangBonus": true
+        },
+        {
+          "type": "buff",
+          "flag": "explosion_debuff_reduction",
+          "value": 0.2,
+          "durationSec": 86400
+        }
+      ],
+      "liquid": {
+        "金": 100,
+        "木": 175,
+        "水": 175,
+        "火": 175,
+        "土": 175,
+        "阴": 0,
+        "阳": 0
+      },
+      "minRealm": "渡劫"
+    },
+    {
+      "id": "pill_salve_hp",
+      "name": "止血散",
+      "rarity": "平凡",
+      "minLayer": 1,
+      "effects": [{ "type": "heal_hp", "flat": 120 }],
+      "liquid": { "金": 0, "木": 3, "水": 2, "火": 0, "土": 2, "阴": 0, "阳": 0 },
+      "note": "恢复120点气血，适合练气前期"
+    },
+    {
+      "id": "pill_salve_mp",
+      "name": "清露丹",
+      "rarity": "平凡",
+      "minLayer": 1,
+      "effects": [{ "type": "heal_mp", "flat": 90 }],
+      "liquid": { "金": 0, "木": 1, "水": 5, "火": 0, "土": 0, "阴": 1, "阳": 1 },
+      "note": "恢复90点灵力，适合练气前期"
+    },
+    {
+      "id": "pill_salve_both",
+      "name": "小还丹",
+      "rarity": "平凡",
+      "minLayer": 2,
+      "effects": [{ "type": "heal_hp", "flat": 80 }, { "type": "heal_mp", "flat": 65 }],
+      "liquid": { "金": 1, "木": 2, "水": 3, "火": 1, "土": 2, "阴": 1, "阳": 1 },
+      "note": "固定恢复气血与灵力，前期常备"
+    },
+    {
+      "id": "pill_heal_hp",
+      "name": "回春丹",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minLayer": 5,
+      "effects": [{ "type": "heal_hp", "percent": 0.32 }],
+      "liquid": { "金": 0, "木": 4, "水": 4, "火": 0, "土": 2, "阴": 0, "阳": 0 },
+      "note": "恢复约32%气血，中后期使用"
+    },
+    {
+      "id": "pill_heal_mp",
+      "name": "聚灵丹",
+      "rarity": "珍品",
+      "minRealm": "练气",
+      "minLayer": 5,
+      "effects": [{ "type": "heal_mp", "percent": 0.38 }],
+      "liquid": { "金": 0, "木": 2, "水": 6, "火": 0, "土": 0, "阴": 2, "阳": 2 },
+      "note": "恢复约38%灵力，中后期使用"
+    },
+    {
+      "id": "pill_heal_both",
+      "name": "复元丹",
+      "rarity": "稀有",
+      "minRealm": "筑基",
+      "minLayer": 1,
+      "effects": [
+        { "type": "heal_hp", "percent": 0.28 },
+        { "type": "heal_mp", "percent": 0.28 }
+      ],
+      "liquid": { "金": 2, "木": 4, "水": 4, "火": 2, "土": 2, "阴": 2, "阳": 2 },
+      "note": "气血与灵力各恢复约28%，筑基后"
+    },
+    {
+      "id": "pill_elixir_hp",
+      "name": "九转还魂丹",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minLayer": 1,
+      "effects": [{ "type": "heal_hp", "percent": 0.52 }],
+      "liquid": { "金": 4, "木": 6, "水": 8, "火": 2, "土": 4, "阴": 4, "阳": 4 },
+      "note": "恢复约52%气血，金丹期珍品"
+    },
+    {
+      "id": "pill_elixir_mp",
+      "name": "太虚聚灵丹",
+      "rarity": "稀有",
+      "minRealm": "金丹",
+      "minLayer": 1,
+      "effects": [{ "type": "heal_mp", "percent": 0.55 }],
+      "liquid": { "金": 2, "木": 2, "水": 10, "火": 0, "土": 0, "阴": 6, "阳": 6 },
+      "note": "恢复约55%灵力，金丹期珍品"
+    },
+    {
+      "id": "pill_elixir_both",
+      "name": "天地同春丹",
+      "rarity": "传说",
+      "minRealm": "元婴",
+      "minLayer": 1,
+      "effects": [
+        { "type": "heal_hp", "percent": 0.45 },
+        { "type": "heal_mp", "percent": 0.45 }
+      ],
+      "liquid": { "金": 6, "木": 8, "水": 8, "火": 6, "土": 6, "阴": 8, "阳": 8 },
+      "note": "气血灵力各恢复约45%，元婴期至宝"
+    },
+    {
+      "id": "pill_battle_power",
+      "name": "力战丹",
+      "rarity": "珍品",
+      "minLayer": 2,
+      "effects": [
+        {
+          "type": "combat_stat",
+          "力量": 4,
+          "耐力": 2,
+          "durationSec": 3600
+        }
+      ],
+      "liquid": { "金": 8, "木": 0, "水": 0, "火": 6, "土": 4, "阴": 0, "阳": 0 },
+      "note": "二层及以上方可生效"
+    },
+    {
+      "id": "pill_battle_arcane",
+      "name": "凝神丹",
+      "rarity": "珍品",
+      "minLayer": 2,
+      "effects": [
+        {
+          "type": "combat_stat",
+          "灵力": 5,
+          "精神": 3,
+          "durationSec": 3600
+        }
+      ],
+      "liquid": { "金": 0, "木": 2, "水": 8, "火": 0, "土": 0, "阴": 4, "阳": 4 },
+      "note": "二层及以上方可生效"
+    },
+    {
+      "id": "pill_battle_swift",
+      "name": "疾风丹",
+      "rarity": "稀有",
+      "minLayer": 2,
+      "effects": [
+        {
+          "type": "combat_stat",
+          "敏捷": 6,
+          "durationSec": 2700
+        }
+      ],
+      "liquid": { "金": 4, "木": 6, "水": 2, "火": 2, "土": 0, "阴": 0, "阳": 6 },
+      "note": "二层及以上方可生效"
+    }
+  ]
+}

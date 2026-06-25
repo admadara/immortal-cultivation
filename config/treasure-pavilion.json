@@ -1,0 +1,22 @@
+{
+  "name": "百宝阁",
+  "sellRarities": ["平凡", "珍品"],
+  "note": "可购买所有凡品、珍品模板道具；稀有及以上仅地摊/秘境/交易所",
+  "priceFormula": {
+    "baseByType": { "药草": 30, "药鼎": 200, "丹火": 150 },
+    "rarityMultiplier": { "平凡": 1, "珍品": 2.5 }
+  },
+  "catalogFile": "treasure-pavilion-catalog.json",
+  "catalogGeneratedBy": "node scripts/gen-treasure-catalog.mjs",
+  "recycle": {
+    "wastePillId": "pill_000",
+    "rate": 0.1,
+    "note": "废丹可卖给百宝阁，回收价 = 本炉投入药材模板基准总价 × 10%"
+  },
+  "pillFireTrade": {
+    "tradable": true,
+    "repairable": false,
+    "fuelScalesWithRarity": true,
+    "note": "火种/丹火可买卖；不可修理；fuelMax 随稀有度见 item-templates / alchemy.pillFire.fuel"
+  }
+}
